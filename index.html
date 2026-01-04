@@ -1,0 +1,1262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Graphic Symmetry - Creative Concept</title>
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+    <!-- Google Fonts -->
+    <link href="./CSS/style.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./CSS/bootstrap.min copy.css" />
+    <link rel="stylesheet" href="./CSS/index.css" />
+    <link rel="icon" href="./Images/Logo.png" />
+</head>
+
+<body>
+    <nav class="custom-navbar d-flex justify-content-between align-items-center">
+        <!-- Logo -->
+        <a class="navbar-brand" href="#">
+            <!-- Replace src with your local image if needed -->
+            <img src="./Images/Molhemon.webp" alt="Logo" onerror="this.style.display='none'" />
+            <span>AGENCY</span>
+        </a>
+
+        <!-- Desktop Links -->
+        <div class="nav-links d-none d-lg-flex align-items-center">
+            <a href="#">Home</a>
+            <!-- Fixed Link -->
+            <a href="./index1.html">Services</a>
+            <a href="./index2.html">Stories</a>
+            <a href="./index3.html">Shop</a>
+            <a href="./index4.html">Contacts</a>
+        </div>
+
+        <!-- Right Side: Mobile Toggle & Theme Icon -->
+        <div class="d-flex align-items-center gap-3">
+            <!-- THEME TOGGLE BUTTON -->
+            <div class="theme-btn" style="cursor: pointer" id="themeToggleBtn">
+                <i class="fa-regular fa-moon fa-lg"></i>
+            </div>
+
+            <!-- Mobile Menu Toggler -->
+            <button class="btn border-0 d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu">
+          <i class="fa-solid fa-bars fa-xl"></i>
+        </button>
+        </div>
+    </nav>
+
+    <!-- ================= MOBILE MENU (OFFCANVAS) ================= -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title fw-bold" id="mobileMenuLabel" style="color: var(--text-main)">
+                MENU
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+
+        <div class="offcanvas-body">
+            <a href="#" class="mobile-nav-link">Home</a>
+            <!-- FIXED MOBILE LINK -->
+            <a href="./index1.html" class="mobile-nav-link">Services</a>
+            <a href="./index2.html" class="mobile-nav-link">Stories</a>
+            <a href="./index3.html" class="mobile-nav-link">Shop</a>
+            <a href="./index4.html" class="mobile-nav-link">Contacts</a>
+        </div>
+    </div>
+
+    <!-- ================= MOBILE MENU (OFFCANVAS) ================= -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileMenu" aria-labelledby="mobileMenuLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title fw-bold" id="mobileMenuLabel">MENU</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <a href="#" class="mobile-nav-link">Home</a>
+            <a href="#" class="mobile-nav-link">Services</a>
+            <a href="#" class="mobile-nav-link">Stories</a>
+            <a href="#" class="mobile-nav-link">Shop</a>
+            <a href="#" class="mobile-nav-link">Contacts</a>
+        </div>
+    </div>
+
+    <!-- ================= HERO SECTION ================= -->
+    <section class="hero-section">
+        <!-- 1. The Image -->
+        <img src="./Images/Background.png" alt="Creative Background" class="hero-bg-img" onerror="this.src='https://images.unsplash.com/photo-1500462918059-b1a0cb512f1d?q=80&w=2574'" />
+        <!-- Note: Added onerror fallback to unsplash in case local file is missing -->
+
+        <!-- 2. Dark Overlay -->
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- ================= NEW ERA / SERVICES SECTION ================= -->
+    <section class="new-era-section">
+        <!-- Header -->
+        <div class="container text-center section-header">
+            <div class="reveal">
+                <h2>Unleashing Visual<br />Potential</h2>
+                <p>
+                    From Riyadh to the world, we design immersive digital experiences. Our motion graphics and branding strategies define the future.
+                </p>
+                <button class="btn btn-custom">Discover Our Services</button>
+            </div>
+        </div>
+
+        <!-- Slider Area -->
+        <div class="paint-stroke-container reveal">
+            <!-- Paint Background -->
+            <div class="paint-bg"></div>
+
+            <!-- MOVING TRACK -->
+            <div class="slider-track" id="infiniteTrack">
+                <!-- === ORIGINAL CARDS === -->
+                <!-- 1. Burger -->
+                <div class="content-card">
+                    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1000" loading="lazy" alt="Burger" />
+                    <div class="position-absolute top-50 start-50 translate-middle text-white text-center w-100">
+                        <h3 style="
+                  font-family: 'Anton';
+                  font-size: 3rem;
+                  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+                ">
+                            TASTY
+                        </h3>
+                    </div>
+                </div>
+
+                <!-- 2. Dark Card -->
+                <div class="content-card card-dark">
+                    <div style="
+                width: 50px;
+                height: 50px;
+                border: 2px solid rgba(255, 255, 255, 0.2);
+                position: absolute;
+                top: 20px;
+                right: 20px;
+              "></div>
+                    <h3>How to be<br /><span>Creative</span><br />With Us</h3>
+                    <p class="text-white-50 mt-3 small">Join us on 15 Aug</p>
+                </div>
+
+                <!-- 3. Camera -->
+                <div class="content-card">
+                    <img src="./Images/Walk.webp" onerror="this.src='https://images.unsplash.com/photo-1492633423870-43d1cd2775eb'" loading="lazy" alt="Camera" />
+                    <div class="position-absolute top-50 start-50 translate-middle text-white text-center w-100">
+                        <h3 style="
+                  font-family: 'Anton';
+                  font-size: 3rem;
+                  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+                ">
+                            FOCUS
+                        </h3>
+                    </div>
+                </div>
+
+                <!-- 4. Dark Card -->
+                <div class="content-card card-dark">
+                    <div style="
+                width: 50px;
+                height: 50px;
+                border: 2px solid rgba(255, 255, 255, 0.2);
+                border-radius: 50%;
+                position: absolute;
+                top: 20px;
+                right: 20px;
+              "></div>
+                    <h3>Mastering<br /><span>Digital</span><br />Arts</h3>
+                    <p class="text-white-50 mt-3 small">Enroll Now</p>
+                </div>
+
+                <!-- 5. Sea -->
+                <div class="content-card">
+                    <img src="./Images/Sea.jpg" onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb'" loading="lazy" alt="Model" />
+                </div>
+
+                <!-- 6. Neon -->
+                <div class="content-card">
+                    <img src="./Images/Floar.jpg" onerror="this.src='https://images.unsplash.com/photo-1555664424-778a69032054'" loading="lazy" alt="Neon" />
+                    <div class="position-absolute top-50 start-50 translate-middle text-white text-center w-100">
+                        <h3 style="
+                  font-family: 'Anton';
+                  font-size: 3rem;
+                  text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.7);
+                ">
+                            NEON
+                        </h3>
+                    </div>
+                </div>
+
+                <!-- 7. Abstract -->
+                <div class="content-card">
+                    <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab" loading="lazy" alt="Abstract" />
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="production-section reveal">
+        <div class="container">
+            <!-- Top Row: Text & Shaped Image -->
+            <div class="row align-items-center mb-5">
+                <!-- Text Column -->
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="production-text">
+                        <h4 class="text-uppercase fw-bold mb-3" style="color: var(--primary-lime)">
+                            Cinematic Storytelling
+                        </h4>
+                        <p class="lead fw-bold mb-3">
+                            "We don't just capture footage; we engineer emotions. Molhemon was founded with a singular belief: that every brand has a visual legacy waiting to be unveiled."
+                        </p>
+                        <p class="text-secondary description-text">
+                            Specializing in high-end commercial production, documentary filmmaking, and brand identity motion graphics, we utilize state-of-the-art cinema technology to transform static concepts into moving masterpieces. From pre-production scripting to post-production
+                            VFX, our lens focuses on the details that define your narrative.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Image Column with Shape Mask -->
+                <div class="col-lg-6 position-relative">
+                    <!-- The organic shape wrapper -->
+                    <div class="image-blob-wrapper">
+                        <img src="./Images/Cinematic.jpg" alt="Video Production Set" class="blob-img" />
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Row: 3 Flip Cards -->
+            <div class="row g-4 mt-4">
+                <!-- Card 1: Vision & Mission -->
+                <div class="col-md-4">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <!-- Front -->
+                            <div class="flip-card-front">
+                                <h3 class="card-title-text">Vision and<br />Mission</h3>
+                            </div>
+                            <!-- Back -->
+                            <div class="flip-card-back">
+                                <h5>Our Vision</h5>
+                                <p class="small">
+                                    To be the global benchmark for visual innovation.
+                                </p>
+                                <h5>Our Mission</h5>
+                                <p class="small mb-0">
+                                    Merging art with strategy to create videos that not only entertain but convert and inspire.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Objectives -->
+                <div class="col-md-4">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <!-- Front -->
+                            <div class="flip-card-front">
+                                <h3 class="card-title-text">Objectives</h3>
+                            </div>
+                            <!-- Back -->
+                            <div class="flip-card-back">
+                                <ul class="text-start ps-3 mb-0 small">
+                                    <li>Enhance brand authority through 4K visuals.</li>
+                                    <li>Maximize audience retention rates.</li>
+                                    <li>Deliver cross-platform adaptable content.</li>
+                                    <li>Pioneer new VFX techniques in the region.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Why Participate? (Why Choose Us) -->
+                <div class="col-md-4">
+                    <div class="flip-card">
+                        <div class="flip-card-inner">
+                            <!-- Front -->
+                            <div class="flip-card-front">
+                                <h3 class="card-title-text">Why<br />Choose Us?</h3>
+                            </div>
+                            <!-- Back -->
+                            <div class="flip-card-back">
+                                <p class="small">
+                                    <span class="card-title-text">We combine with marketing</span
+                    >
+                    Our team handles everything from the first storyboard sketch
+                    to the final color grade.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="stages-section">
+      <div class="container">
+        <!-- Section Title -->
+        <div class="row mb-5">
+          <div class="col-12">
+            <h4
+              class="text-uppercase fw-bold mb-2"
+              style="color: var(--primary-lime)"
+            >
+              Production Journey
+            </h4>
+            <h2 class="fw-bold" style="color: var(--text-main)">
+              From Concept to Screen
+            </h2>
+          </div>
+        </div>
+
+        <!-- Added 'align-items-stretch' to make both columns equal height -->
+        <div class="row position-relative align-items-stretch">
+          <!-- LEFT COLUMN: The Stages List -->
+          <div class="col-lg-6 z-2">
+            <div class="stages-list">
+              <!-- Stage 1 -->
+              <div
+                class="stage-card active"
+                onmouseenter="changeStageImage(this)"
+                data-img="./Images/Action.avif"
+              >
+                <div class="stage-number">1</div>
+                <div class="stage-content">
+                  <h5>Concept & Scripting</h5>
+                  <p class="stage-date">Initial Phase • Weeks 1-2</p>
+                  <p class="stage-desc">
+                    We start by deconstructing your brand goals. Our team crafts
+                    detailed storyboards and scripts, defining the tone, voice,
+                    and visual style before a single camera rolls.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Stage 2 -->
+              <div
+                class="stage-card"
+                onmouseenter="changeStageImage(this)"
+                data-img="./Images/Actor.jpg"
+              >
+                <div class="stage-number">2</div>
+                <div class="stage-content">
+                  <h5>Production & Filming</h5>
+                  <p class="stage-date">Shooting Phase • Weeks 3-4</p>
+                  <p class="stage-desc">
+                    Lights, camera, action. Utilizing cinema-grade 4K/8K cameras
+                    and professional lighting rigs, we capture every frame with
+                    precision, directing talent to deliver authentic
+                    performances.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Stage 3 (Corrected Content) -->
+              <div
+                class="stage-card"
+                onmouseenter="changeStageImage(this)"
+                data-img="./Images/Engineer.jpg"
+              >
+                <div class="stage-number">3</div>
+                <div class="stage-content">
+                  <h5>Editing & VFX</h5>
+                  <p class="stage-date">Post-Production • Weeks 5-6</p>
+                  <p class="stage-desc">
+                    This is where the magic happens. Our editors handle color
+                    grading, sound design, voiceovers, and advanced visual
+                    effects to polish the raw footage into a masterpiece.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Stage 4 (Corrected Content) -->
+              <div
+                class="stage-card"
+                onmouseenter="changeStageImage(this)"
+                data-img="./Images/Canon.jpg"
+              >
+                <div class="stage-number">4</div>
+                <div class="stage-content">
+                  <h5>Client Review</h5>
+                  <p class="stage-date">Refinement • Week 7</p>
+                  <p class="stage-desc">
+                    Your vision matters. We present the draft cuts for your
+                    feedback, making necessary adjustments to ensure the final
+                    product aligns perfectly with your expectations.
+                  </p>
+                </div>
+              </div>
+              <div
+                class="stage-card"
+                onmouseenter="changeStageImage(this)"
+                data-img="./Images/the-master.png"
+              >
+                <div class="stage-number">5</div>
+                <div class="stage-content">
+                  <h5>Grand Premiere & Launch</h5>
+                  <p class="stage-date">Final Delivery • Week 8</p>
+                  <p class="stage-desc">
+                    The final cut is delivered in multiple formats optimized for
+                    cinema, web, and social media. We help strategize the
+                    release for maximum impact.ons.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT COLUMN: The Sticky Image -->
+          <div class="col-lg-6 d-none d-lg-block">
+            <div class="sticky-image-wrapper">
+              <!-- The Image that changes -->
+              <img
+                id="dynamicStageImg"
+                src="./Images/Action.avif"
+                alt="Stage Preview"
+              />
+              <!-- Overlay -->
+              <div class="img-overlay"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ================= AWARDS SECTION ================= -->
+    <section class="awards-section">
+      <!-- 1. Dynamic Background Image -->
+      <img
+        id="awardsBg"
+        src="./Images/Triangle.jpg"
+        alt="Awards Background"
+        class="awards-bg-img"
+      />
+      <!-- Overlay for readability -->
+      <div class="awards-overlay"></div>
+
+      <div class="container position-relative z-2">
+        <!-- Header -->
+        <div class="row mb-5">
+          <div class="col-12">
+            <h4
+              class="text-uppercase fw-bold mb-2"
+              style="color: var(--primary-lime)"
+            >
+              Recognition
+            </h4>
+            <h2 class="fw-bold text-white">Celebrating Excellence</h2>
+          </div>
+        </div>
+
+        <div class="row align-items-center">
+          <!-- LEFT: The Glass Award Grid -->
+          <div class="col-lg-7 mb-5 mb-lg-0">
+            <div class="glass-award-panel">
+              <!-- Top Big Card (Lime) -->
+              <div
+                class="award-card big-card mb-3"
+                onmouseenter="changeAwardBg('./Images/Room.jpg')"
+                onmouseleave="resetAwardBg()"
+              >
+                <h3>Production of the Year</h3>
+              </div>
+
+              <!-- Bottom Grid (Small Cards) -->
+              <div class="award-grid">
+                <div
+                  class="award-card small-card"
+                  onmouseenter="changeAwardBg('./Images/man-filming.jpg')"
+                  onmouseleave="resetAwardBg()"
+                >
+                  Best Cinematography
+                </div>
+
+                <div
+                  class="award-card small-card"
+                  onmouseenter="changeAwardBg('./Images/Ideas.jpg')"
+                  onmouseleave="resetAwardBg()"
+                >
+                  Audience Choice
+                </div>
+
+                <div
+                  class="award-card small-card"
+                  onmouseenter="changeAwardBg('./Images/Visual.jpg')"
+                  onmouseleave="resetAwardBg()"
+                >
+                  Best Visual Effects
+                </div>
+
+                <div
+                  class="award-card small-card"
+                  onmouseenter="changeAwardBg('./Images/Sound.jpg')"
+                  onmouseleave="resetAwardBg()"
+                >
+                  Sound Design
+                </div>
+
+                <div
+                  class="award-card small-card"
+                  onmouseenter="changeAwardBg('./Images/Creative.jpg')"
+                  onmouseleave="resetAwardBg()"
+                >
+                  Creative Direction
+                </div>
+
+                <div
+                  class="award-card small-card"
+                  onmouseenter="changeAwardBg('./Images/Editing.jpg')"
+                  onmouseleave="resetAwardBg()"
+                >
+                  Best Editing
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: Text Info -->
+          <div class="col-lg-5 text-white ps-lg-5">
+            <h2 class="display-4 fw-bold mb-2">Total Awards</h2>
+            <h2
+              class="display-4 fw-bold mb-4"
+              style="color: var(--primary-lime)"
+            >
+              500,000 SAR
+            </h2>
+
+            <p
+              class="lead"
+              style="font-size: 1rem; opacity: 0.9; line-height: 1.8"
+            >
+              The grand prize is dedicated to the creative minds participating
+              in our annual Film Festival. Winners are selected based on the
+              total impact of their visual storytelling, judged by industry
+              experts on technical prowess, narrative depth, and innovation.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ================= ADDITIONAL INFO / FAQ SECTION ================= -->
+    <section class="info-section">
+      <div class="container">
+        <!-- Header -->
+        <div class="row mb-4">
+          <div class="col-12">
+            <h4 class="fw-bold" style="color: var(--primary-lime)">
+              Additional Information
+            </h4>
+            <h3 class="fw-bold" style="color: var(--text-main)">
+              Terms and Frequently Asked Questions
+            </h3>
+          </div>
+        </div>
+
+        <!-- Custom Tabs -->
+        <ul class="nav custom-tabs mb-4" id="infoTabs" role="tablist">
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link active"
+              id="conditions-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#conditions"
+              type="button"
+              role="tab"
+              aria-selected="true"
+            >
+              General Conditions
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link"
+              id="production-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#production"
+              type="button"
+              role="tab"
+              aria-selected="false"
+            >
+              Production Process
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link"
+              id="rights-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#rights"
+              type="button"
+              role="tab"
+              aria-selected="false"
+            >
+              Copyrights & Usage
+            </button>
+          </li>
+          <li class="nav-item" role="presentation">
+            <button
+              class="nav-link"
+              id="payment-tab"
+              data-bs-toggle="tab"
+              data-bs-target="#payment"
+              type="button"
+              role="tab"
+              aria-selected="false"
+            >
+              Payment & Delivery
+            </button>
+          </li>
+        </ul>
+
+        <!-- Tab Content -->
+        <div class="tab-content" id="infoTabsContent">
+          <!-- TAB 1: General Conditions (Contains the 5 Items) -->
+          <div
+            class="tab-pane fade show active"
+            id="conditions"
+            role="tabpanel"
+          >
+            <div class="accordion custom-accordion" id="accordionCondition">
+              <!-- Item 1 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseOne"
+                  >
+                    General Service Agreement
+                  </button>
+                </h2>
+                <div
+                  id="collapseOne"
+                  class="accordion-collapse collapse show"
+                  data-bs-parent="#accordionCondition"
+                >
+                  <div class="accordion-body">
+                    By booking a session with our agency, the client agrees to
+                    the timeline and scope defined in the initial quotation. We
+                    are committed to delivering high-quality visual content that
+                    meets industry standards. Both parties must sign a formal
+                    contract before pre-production begins to ensure clarity on
+                    deliverables.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 2 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseTwo"
+                  >
+                    Intellectual Property Rights
+                  </button>
+                </h2>
+                <div
+                  id="collapseTwo"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionCondition"
+                >
+                  <div class="accordion-body">
+                    Upon final payment, the client receives full usage rights
+                    for the final video product. However, raw footage, project
+                    files, and unedited assets remain the intellectual property
+                    of the agency unless a "Buyout" fee is negotiated
+                    separately. We reserve the right to display the final work
+                    in our portfolio.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 3 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree"
+                  >
+                    Legal Responsibility & Permits
+                  </button>
+                </h2>
+                <div
+                  id="collapseThree"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionCondition"
+                >
+                  <div class="accordion-body">
+                    The client is responsible for obtaining necessary
+                    permissions for filming at specific private locations or
+                    events. Our agency handles general drone permits and public
+                    filming licenses. We are not liable for legal disputes
+                    arising from content provided directly by the client (e.g.,
+                    logos, music, or scripts).
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 4 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseFour"
+                  >
+                    Revision Policy
+                  </button>
+                </h2>
+                <div
+                  id="collapseFour"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionCondition"
+                >
+                  <div class="accordion-body">
+                    Our standard package includes two rounds of revisions at no
+                    extra cost. These revisions cover editing changes, color
+                    grading tweaks, and sound adjustments. Any major structural
+                    changes (e.g., re-shooting scenes or changing the agreed
+                    script) will incur additional fees based on the extra
+                    production hours required.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 5 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseFive"
+                  >
+                    Cancellation & Rescheduling
+                  </button>
+                </h2>
+                <div
+                  id="collapseFive"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionCondition"
+                >
+                  <div class="accordion-body">
+                    We understand that plans change. Clients may reschedule a
+                    shoot up to 72 hours in advance without penalty.
+                    Cancellations made less than 48 hours before the shoot will
+                    result in a forfeiture of the deposit to cover crew booking
+                    costs and equipment rentals that have already been secured.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- (Other tabs are empty placeholders for now, following the structure) -->
+          <div class="tab-pane fade" id="production" role="tabpanel">
+            <div class="accordion custom-accordion" id="accordionConditions">
+              <!-- Item 1 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseOne1"
+                  >
+                    Creative Direction & Style
+                  </button>
+                </h2>
+                <div
+                  id="collapseOne1"
+                  class="accordion-collapse collapse show"
+                  data-bs-parent="#accordionConditions"
+                >
+                  <div class="accordion-body">
+                    The client acknowledges that creative decisions, including
+                    filming style, editing approach, and visual treatment, are
+                    based on the agency’s professional expertise and prior
+                    agreement. Minor stylistic preferences may be accommodated,
+                    but the final creative direction remains at the discretion
+                    of the agency to ensure quality and consistency.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 2 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseTwo2"
+                  >
+                    On-Set Conduct & Cooperation
+                  </button>
+                </h2>
+                <div
+                  id="collapseTwo2"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionConditions"
+                >
+                  <div class="accordion-body">
+                    The client agrees to ensure a safe and respectful working
+                    environment during production. Any interference, unsafe
+                    behavior, or lack of cooperation that disrupts the shoot may
+                    result in delays or early termination, with additional costs
+                    charged for extended production time.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 3 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree3"
+                  >
+                    Third-Party Services
+                  </button>
+                </h2>
+                <div
+                  id="collapseThree3"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionConditions"
+                >
+                  <div class="accordion-body">
+                    If third-party services such as actors, voice-over artists,
+                    models, or special locations are required, associated costs
+                    will be billed separately unless included in the quotation.
+                    The agency is not responsible for performance issues or
+                    delays caused by third-party vendors beyond its control.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 4 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseFour4"
+                  >
+                    Data Storage & Archiving
+                  </button>
+                </h2>
+                <div
+                  id="collapseFour4"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionConditions"
+                >
+                  <div class="accordion-body">
+                    Final project files will be stored by the agency for a
+                    limited period after delivery. The agency is not responsible
+                    for long-term archiving of footage or project files unless a
+                    storage agreement is arranged. Requests for file retrieval
+                    after the storage period may incur additional fe
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 5 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseFive5"
+                  >
+                    Governing Law & Jurisdiction
+                  </button>
+                </h2>
+                <div
+                  id="collapseFive5"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionConditions"
+                >
+                  <div class="accordion-body">
+                    This agreement shall be governed by and interpreted in
+                    accordance with applicable local laws. Any disputes arising
+                    from the project shall be subject to the exclusive
+                    jurisdiction of the competent courts, unless otherwise
+                    agreed in writing by both parties.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="rights" role="tabpanel">
+            <div class="accordion custom-accordion" id="accordionConditions">
+              <!-- Item 1 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseOne11"
+                  >
+                    Payment Terms
+                  </button>
+                </h2>
+                <div
+                  id="collapseOne11"
+                  class="accordion-collapse collapse show"
+                  data-bs-parent="#accordionConditions"
+                >
+                  <div class="accordion-body">
+                    A non-refundable deposit is required to secure the booking
+                    date, with the remaining balance due upon project completion
+                    or before final delivery, unless otherwise agreed in
+                    writing. Late payments may result in delayed delivery of
+                    final assets. All prices quoted are exclusive of applicable
+                    taxes unless stated otherwise.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 2 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseTwo22"
+                  >
+                    Delivery Timeline
+                  </button>
+                </h2>
+                <div
+                  id="collapseTwo22"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionConditions"
+                >
+                  <div class="accordion-body">
+                    Estimated delivery timelines are provided in good faith and
+                    depend on timely client feedback and approvals. Delays
+                    caused by late responses, additional revision requests, or
+                    changes in scope may extend the final delivery date. The
+                    agency is not responsible for delays beyond its reasonable
+                    control
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 3 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree33"
+                  >
+                    Client Feedback & Approvals
+                  </button>
+                </h2>
+                <div
+                  id="collapseThree33"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionConditions"
+                >
+                  <div class="accordion-body">
+                    The client agrees to provide consolidated feedback within
+                    the agreed review period. Failure to respond within this
+                    timeframe may be considered approval of the delivered
+                    version. Any feedback submitted after approval may be
+                    treated as a new revision request and billed accordingly.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 4 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseFour44"
+                  >
+                    Force Majeure
+                  </button>
+                </h2>
+                <div
+                  id="collapseFour44"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionConditions"
+                >
+                  <div class="accordion-body">
+                    The agency shall not be held liable for delays,
+                    cancellations, or failure to perform due to circumstances
+                    beyond reasonable control, including but not limited to
+                    natural disasters, government restrictions, illness,
+                    equipment failure, or unforeseen safety concerns. In such
+                    cases, both parties will make reasonable efforts to
+                    reschedule.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 5 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseFive55"
+                  >
+                    Confidentiality
+                  </button>
+                </h2>
+                <div
+                  id="collapseFive55"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionConditions"
+                >
+                  <div class="accordion-body">
+                    Both parties agree to keep confidential any sensitive
+                    information shared during the course of the project,
+                    including business strategies, unreleased content, and
+                    proprietary materials. This obligation remains in effect
+                    even after project completion, unless disclosure is required
+                    by law or permitted in writing.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="tab-pane fade" id="payment" role="tabpanel">
+            <div class="accordion custom-accordion" id="accordionConditions">
+              <!-- Item 1 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseOne111"
+                  >
+                    Payment Terms
+                  </button>
+                </h2>
+                <div
+                  id="collapseOne111"
+                  class="accordion-collapse collapse show"
+                  data-bs-parent="#accordionConditions"
+                >
+                  <div class="accordion-body">
+                    A non-refundable deposit is required to secure the booking
+                    date, with the remaining balance due upon project completion
+                    or before final delivery, unless otherwise agreed in
+                    writing. Late payments may result in delayed delivery of
+                    final assets. All prices quoted are exclusive of applicable
+                    taxes unless stated otherwise.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 2 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseTwo222"
+                  >
+                    Weather & Environmental Conditions
+                  </button>
+                </h2>
+                <div
+                  id="collapseTwo222"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionConditions"
+                >
+                  <div class="accordion-body">
+                    Outdoor productions are subject to weather and environmental
+                    conditions. If conditions are deemed unsafe or unsuitable
+                    for professional results, the agency may recommend
+                    postponement. Any additional costs resulting from
+                    weather-related delays will be discussed and approved in
+                    advance.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 3 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseThree333"
+                  >
+                    Client Availability
+                  </button>
+                </h2>
+                <div
+                  id="collapseThree333"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionConditions"
+                >
+                  <div class="accordion-body">
+                    The client is responsible for ensuring that all brand
+                    messages, claims, and representations provided are accurate
+                    and compliant with applicable regulations. The agency is not
+                    responsible for verifying factual or legal accuracy of
+                    client-supplied information.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 4 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseFour444"
+                  >
+                    Exclusivity & Non-Compete
+                  </button>
+                </h2>
+                <div
+                  id="collapseFour444"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionConditions"
+                >
+                  <div class="accordion-body">
+                    Unless explicitly stated in writing, the agreement does not
+                    grant exclusivity. The agency reserves the right to work
+                    with other clients, including competitors, provided that
+                    confidential information is not disclosed.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 5 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header">
+                  <button
+                    class="accordion-button collapsed"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#collapseFive555"
+                  >
+                    Communication Channels
+                  </button>
+                </h2>
+                <div
+                  id="collapseFive555"
+                  class="accordion-collapse collapse"
+                  data-bs-parent="#accordionConditions"
+                >
+                  <div class="accordion-body">
+                    All project-related communication must be conducted through
+                    agreed official channels. Instructions or approvals given
+                    outside these channels may not be considered valid or
+                    binding, and the agency shall not be responsible for
+                    resulting misunderstandings.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ================= PERFORMANCE / CTA SECTION ================= -->
+    <section class="performance-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <!-- LEFT COLUMN: Text Content -->
+          <div class="col-lg-6 mb-5 mb-lg-0 z-2 position-relative">
+            <h1 class="display-4 fw-bold mb-3 section-title">
+              Unlimited creativity,<br />
+              <span class="highlight-text" style="color: var(--primary-lime)"
+                >unbeatable quality</span
+              >
+            </h1>
+
+            <p class="lead mb-4 section-desc">
+              We engineer high-performance visual content. Experience
+              cinema-grade production with
+              <span class="fw-bold text-highlight">zero lag</span> in communication and
+                                    <span class="fw-bold text-highlight">100% uptime</span> on creativity.
+                                </p>
+
+                                <!-- Pricing Card -->
+                                <div class="pricing-card p-3 mb-4 rounded-3 d-inline-block">
+                                    <p class="small mb-1 text-decoration-line-through opacity-75">
+                                        $5,000 / project
+                                    </p>
+                                    <h3 class="m-0 pricing-text">
+                                        <span style="color: var(--primary-lime)">$2,500</span>
+                                        <span class="fs-6 opacity-75">/ Starting Package</span>
+                                    </h3>
+                                </div>
+
+                                <!-- Feature List -->
+                                <ul class="feature-list list-unstyled mb-5">
+                                    <li class="mb-3 d-flex align-items-center">
+                                        <i class="fa-solid fa-bolt me-3"></i>
+                                        <span><strong>Rapid Delivery:</strong> First draft in 72
+                  hours</span
+                >
+              </li>
+              <li class="mb-3 d-flex align-items-center">
+                <i class="fa-solid fa-video me-3"></i>
+                <span
+                  ><strong>4K/8K Resolution:</strong> Crystal clear
+                  imagery</span
+                >
+              </li>
+              <li class="mb-3 d-flex align-items-center">
+                <i class="fa-solid fa-infinity me-3"></i>
+                <span
+                  ><strong>Unlimited Revisions:</strong> Until perfection</span
+                >
+              </li>
+            </ul>
+
+            <p class="mt-3 small opacity-50 section-desc">
+              * 14-day money-back guarantee on deposit.
+            </p>
+          </div>
+
+          <!-- RIGHT COLUMN: JavaScript Canvas Globe -->
+          <div
+            class="col-lg-6 position-relative d-flex justify-content-center align-items-center"
+          >
+            <!-- The Canvas Element -->
+            <canvas id="globeCanvas"></canvas>
+
+            <!-- Radial Gradient for depth -->
+            <div class="canvas-glow"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="./Javascript/bootstrap.bundle.min.js"></script>
+    <script src="./Javascript/index.js"></script>
+  </body>
+</html>

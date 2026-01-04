@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us - Molhemon Agency</title>
+    <link rel="icon" href="./Images/Logo.png" />
+
+    <!-- Icons & Fonts -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;600;900&display=swap" rel="stylesheet" />
+
+    <!-- Bootstrap CSS -->
+    <link href="./CSS/bootstrap.min copy.css" rel="stylesheet" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./CSS/index.css" />
+    <!-- Global Styles -->
+    <link rel="stylesheet" href="./CSS/index4.css" />
+    <!-- Contact Page Styles -->
+</head>
+
+<body>
+    <!-- ================= NAVBAR ================= -->
+    <nav class="custom-navbar d-flex justify-content-between align-items-center">
+        <!-- Logo -->
+        <a class="navbar-brand" href="index.html">
+            <img src="./Images/Molhemon.webp" alt="Logo" onerror="this.style.display='none'" />
+            <span>AGENCY</span>
+        </a>
+
+        <!-- Desktop Links -->
+        <div class="nav-links d-none d-lg-flex align-items-center">
+            <a href="index.html">Home</a>
+            <a href="./index1.html">Services</a>
+            <a href="./index2.html">Stories</a>
+            <a href="./index3.html">Shop</a>
+            <!-- Active Link -->
+            <a href="./index4.html" style="color: var(--primary-purple) !important">Contacts</a
+        >
+      </div>
+
+      <!-- Right Side -->
+      <div class="d-flex align-items-center gap-3">
+        <div class="theme-btn" style="cursor: pointer" id="themeToggleBtn">
+          <i class="fa-regular fa-moon fa-lg"></i>
+        </div>
+        <button
+          class="btn border-0 d-lg-none"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#mobileMenu"
+        >
+          <i class="fa-solid fa-bars fa-xl"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- ================= MOBILE MENU ================= -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileMenu">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title fw-bold" style="color: var(--text-main)">
+          MENU
+        </h5>
+        <button
+          type="button"
+          class="btn-close"
+          data-bs-dismiss="offcanvas"
+        ></button>
+      </div>
+      <div class="offcanvas-body">
+        <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="./index1.html" class="mobile-nav-link">Services</a>
+            <a href="./index2.html" class="mobile-nav-link">Stories</a>
+            <a href="./index3.html" class="mobile-nav-link">Shop</a>
+            <a href="./index4.html" class="mobile-nav-link" style="color: var(--primary-lime)">Contacts</a
+        >
+      </div>
+    </div>
+
+    <!-- ================= 1. HERO & FORM ================= -->
+    <section class="contact-hero section-padding">
+      <div class="container">
+        <div class="row py-5">
+          <!-- Left: Form -->
+          <div class="col-lg-5 mb-5 mb-lg-0 reveal active">
+            <form id="contactForm">
+              <div class="mb-4">
+                <input
+                  type="text"
+                  class="form-control custom-input"
+                  placeholder="Name"
+                  required
+                />
+              </div>
+              <div class="mb-4">
+                <input
+                  type="email"
+                  class="form-control custom-input"
+                  placeholder="Email"
+                  required
+                />
+              </div>
+              <div class="mb-4">
+                <input
+                  type="text"
+                  class="form-control custom-input"
+                  placeholder="Title / Subject"
+                />
+              </div>
+              <div class="mb-5">
+                <textarea
+                  class="form-control custom-input"
+                  rows="4"
+                  placeholder="Message"
+                  required
+                ></textarea>
+              </div>
+              <button
+                type="submit"
+                class="btn btn-lime w-100 py-3 rounded-pill fw-bold"
+                id="submitBtn"
+              >
+                Send Message
+              </button>
+            </form>
+          </div>
+
+          <!-- Right: Details & Map -->
+          <div class="col-lg-6 offset-lg-1 reveal">
+            <!-- 2. CONTACT DETAILS GRID -->
+            <div class="row mb-5 gx-0 contact-details-grid">
+              <div class="col-sm-4 mb-4 mb-sm-0">
+                <h6 class="fw-bold mb-2" style="color: var(--text-main)">
+                  Call Us
+                </h6>
+                <p class="text-secondary mb-0">+966 50 000 0000</p>
+              </div>
+              <div class="col-sm-4 mb-4 mb-sm-0">
+                <h6 class="fw-bold mb-2" style="color: var(--text-main)">
+                  Drop a line
+                </h6>
+                <p class="text-secondary mb-0">hello@molhemon.me</p>
+              </div>
+              <div class="col-sm-4">
+                <h6 class="fw-bold mb-2" style="color: var(--text-main)">
+                  Follow our work
+                </h6>
+                <div class="social-links">
+                  <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-vimeo"></i></a>
+        </div>
+        </div>
+        </div>
+
+        <!-- 3. LOCATION MAP -->
+        <div class="map-container shadow-lg">
+            <iframe src="https://maps.google.com/maps?q=30.0633088,31.4537691&hl=en&z=17&output=embed" width="100%" height="100%" style="border: 0" allowfullscreen="" loading="lazy">
+              </iframe>
+            <div class="map-card">
+                <div class="d-flex align-items-center">
+                    <div class="icon-box me-3">
+                        <i class="fa-solid fa-location-dot"></i>
+                    </div>
+                    <div>
+                        <h6 class="mb-0 fw-bold" style="color: var(--text-main)">
+                            Molhemon HQ
+                        </h6>
+                        <small>New Cairo, Egypt</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+        </div>
+        </div>
+        </section>
+
+        <!-- ================= 4. OFFICE HOURS & INFO ================= -->
+        <section class="info-grid-section">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-md-4 reveal">
+                        <div class="info-card">
+                            <i class="fa-regular fa-clock fa-2x mb-3 text-lime"></i>
+                            <h4 class="fw-bold" style="color: var(--text-main)">
+                                Working Hours
+                            </h4>
+                            <p class="text-secondary mb-0">Sun - Thu: 9:00 AM - 6:00 PM</p>
+                            <p class="text-secondary">Fri - Sat: Closed</p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 reveal">
+                        <div class="info-card">
+                            <i class="fa-solid fa-handshake fa-2x mb-3 text-lime"></i>
+                            <h4 class="fw-bold" style="color: var(--text-main)">
+                                Partnerships
+                            </h4>
+                            <p class="text-secondary">Interested in collaborating?</p>
+                            <a href="#" class="text-lime fw-bold text-decoration-none">partner@molhemon.me</a
+              >
+            </div>
+          </div>
+          <div class="col-md-4 reveal">
+            <div class="info-card">
+              <i class="fa-solid fa-briefcase fa-2x mb-3 text-lime"></i>
+              <h4 class="fw-bold" style="color: var(--text-main)">Careers</h4>
+              <p class="text-secondary">Join the creative squad.</p>
+              <a href="#" class="text-lime fw-bold text-decoration-none"
+                >jobs@molhemon.me</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- ================= 6. GLOBAL REACH (Stats) ================= -->
+    <section class="global-reach-section">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-6 mb-5 mb-lg-0 reveal">
+            <h4 class="fw-bold" style="color: var(--primary-lime)">
+              Global Footprint
+            </h4>
+            <h2 class="display-5 fw-bold text-white mb-4">
+              CREATIVITY KNOWS<br />NO BORDERS
+            </h2>
+            <p class="text-white-50 mb-4">
+              From Riyadh to New York, our team coordinates productions across
+              time zones. We have boots on the ground in 12 major cities.
+            </p>
+            <div class="row g-4">
+              <div class="col-4">
+                <h2 class="fw-bold text-white">12</h2>
+                <p class="small text-white-50 text-uppercase">Countries</p>
+              </div>
+              <div class="col-4">
+                <h2 class="fw-bold text-white">45</h2>
+                <p class="small text-white-50 text-uppercase">
+                  Partner Studios
+                </p>
+              </div>
+              <div class="col-4">
+                <h2 class="fw-bold text-white">24h</h2>
+                <p class="small text-white-50 text-uppercase">Turnaround</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-6 reveal">
+            <!-- Abstract Map Representation -->
+            <div class="map-graphic">
+              <img
+                src="./Images/Space.jpg"
+                alt="World Map"
+                class="img-fluid rounded-4 shadow-lg"
+              />
+              <div
+                class="location-dot dot-1"
+                data-bs-toggle="tooltip"
+                title="Riyadh"
+              ></div>
+              <div
+                class="location-dot dot-2"
+                data-bs-toggle="tooltip"
+                title="London"
+              ></div>
+              <div
+                class="location-dot dot-3"
+                data-bs-toggle="tooltip"
+                title="New York"
+              ></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. NEWSLETTER ================= -->
+    <section class="newsletter-section">
+      <div class="container">
+        <div class="newsletter-box text-center reveal">
+          <i class="fa-regular fa-paper-plane fa-3x mb-4 text-lime"></i>
+          <h2 class="fw-bold text-white mb-3">Join the Inner Circle</h2>
+          <p class="text-white-50 mb-5 mx-auto" style="max-width: 500px">
+            Get behind-the-scenes insights, exclusive LUTs, and production tips
+            delivered to your inbox weekly. No spam, just value.
+          </p>
+          <form id="newsletterForm" class="mx-auto" style="max-width: 500px">
+            <div class="input-group">
+              <input
+                type="email"
+                class="form-control newsletter-input"
+                placeholder="Enter your email address"
+                required
+              />
+              <button class="btn btn-lime px-4 fw-bold" type="submit">
+                Subscribe
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 8. PRESS & RESOURCES ================= -->
+    <section class="resources-section">
+      <div class="container">
+        <div class="text-center mb-5 reveal">
+          <h4 class="fw-bold" style="color: var(--primary-lime)">Resources</h4>
+          <h2 class="fw-bold" style="color: var(--text-main)">
+            MEDIA & PRESS KITS
+          </h2>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <!-- Resource 1 -->
+          <div class="col-md-4 reveal">
+            <div class="resource-card">
+              <div class="icon-box-sm mb-3">
+                <i class="fa-solid fa-file-pdf"></i>
+              </div>
+              <h5 class="fw-bold" style="color: var(--text-main)">
+                Company Profile
+              </h5>
+              <p class="small text-secondary mb-4">
+                Detailed breakdown of our services, case studies, and pricing
+                structure.
+              </p>
+              <a href="#" class="btn btn-sm btn-outline-custom rounded-pill"
+                >Download PDF</a
+              >
+            </div>
+          </div>
+
+          <!-- Resource 2 -->
+          <div class="col-md-4 reveal">
+            <div class="resource-card">
+              <div class="icon-box-sm mb-3">
+                <i class="fa-solid fa-images"></i>
+              </div>
+              <h5 class="fw-bold" style="color: var(--text-main)">
+                Brand Assets
+              </h5>
+              <p class="small text-secondary mb-4">
+                Official logos, color palettes, and usage guidelines for
+                partners.
+              </p>
+              <a href="#" class="btn btn-sm btn-outline-custom rounded-pill"
+                >Download ZIP</a
+              >
+            </div>
+          </div>
+
+          <!-- Resource 3 -->
+          <div class="col-md-4 reveal">
+            <div class="resource-card">
+              <div class="icon-box-sm mb-3">
+                <i class="fa-solid fa-video"></i>
+              </div>
+              <h5 class="fw-bold" style="color: var(--text-main)">
+                2025 Showreel
+              </h5>
+              <p class="small text-secondary mb-4">
+                High-resolution video file of our latest work for offline
+                viewing.
+              </p>
+              <a href="#" class="btn btn-sm btn-outline-custom rounded-pill"
+                >Download MP4</a
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 9. SOCIAL FEED (Connect) ================= -->
+    <section class="social-feed-section">
+      <div class="container-fluid px-0">
+        <div class="row g-0">
+          <div class="col-md-2 col-4 reveal">
+            <div class="insta-item">
+              <img src="./Images/Camera2.jpg" alt="Insta 1" />
+              <div class="insta-overlay">
+                <i class="fa-brands fa-instagram"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-2 col-4 reveal">
+            <div class="insta-item">
+              <img src="./Images/Out.jpg" alt="Insta 2" />
+              <div class="insta-overlay">
+                <i class="fa-brands fa-instagram"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-2 col-4 reveal">
+            <div class="insta-item">
+              <img src="./Images/Clint4.jpg" alt="Insta 3" />
+              <div class="insta-overlay">
+                <i class="fa-brands fa-instagram"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-2 col-4 reveal">
+            <div class="insta-item">
+              <img src="./Images/Apple.jpg" alt="Insta 4" />
+              <div class="insta-overlay">
+                <i class="fa-brands fa-instagram"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-2 col-4 reveal">
+            <div class="insta-item">
+              <img
+                src="./Images/525662122_1264484872355831_8973013921736296553_n.jpg"
+                alt="Insta 5"
+              />
+              <div class="insta-overlay">
+                <i class="fa-brands fa-instagram"></i>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-2 col-4 reveal">
+            <div class="insta-item">
+              <div class="insta-text">
+                <h5 class="fw-bold m-0 text-white">@MOLHEMON</h5>
+                <a href="#" class="small text-lime text-decoration-none"
+                  >Follow Us</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 10. DIRECT CHAT (Floating) ================= -->
+    <section class="direct-chat-section section-padding">
+      <div class="container text-center reveal">
+        <h2 class="fw-bold mb-4" style="color: var(--text-main)">
+          Need an immediate answer?
+        </h2>
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+          <a href="#" class="chat-btn whatsapp">
+            <i class="fa-brands fa-whatsapp fa-2x"></i>
+            <span>Chat on WhatsApp</span>
+          </a>
+                            <a href="#" class="chat-btn telegram">
+                                <i class="fa-brands fa-telegram fa-2x"></i>
+                                <span>Chat on Telegram</span>
+                            </a>
+                            <a href="https://www.facebook.com/molhemoncreativeagency/" target="_blank" class="chat-btn facebook">
+                                <i class="fa-brands fa-facebook-f fa-2x"></i>
+                                <span>Chat on Facebook</span>
+                            </a>
+                        </div>
+                    </div>
+        </section>
+        <!-- FOOTER -->
+        <!-- ================= AGENCY FOOTER ================= -->
+        <footer class="agency-footer">
+            <div class="container">
+                <div class="row g-5">
+                    <!-- COLUMN 1: BRAND & INFO -->
+                    <div class="col-lg-4 col-md-6">
+                        <a href="index.html" class="footer-brand d-flex align-items-center mb-4 text-decoration-none">
+                            <!-- Logo Image -->
+                            <img src="./Images/Molhemon.webp" alt="Molhemon Logo" style="height: 40px" onerror="this.style.display='none'" />
+                            <span class="ms-2 fw-bold text-white h4 mb-0">AGENCY</span>
+                        </a>
+                        <p class="text-white-50 mb-4">
+                            We are a Riyadh-based creative production house specializing in cinematic storytelling, motion graphics, and digital experiences that leave a lasting mark.
+                        </p>
+                        <div class="social-icons d-flex gap-3">
+                            <a href="#" class="social-btn"><i class="fa-brands fa-instagram"></i
+              ></a>
+                            <a href="https://www.facebook.com/molhemoncreativeagency/" target="_blank" class="social-btn"><i class="fa-brands fa-facebook-f"></i
+              ></a>
+                            <a href="#" class="social-btn"><i class="fa-brands fa-linkedin-in"></i
+              ></a>
+                            <a href="#" class="social-btn"><i class="fa-brands fa-youtube"></i
+              ></a>
+                        </div>
+                    </div>
+
+                    <!-- COLUMN 2: SITEMAP -->
+                    <div class="col-lg-2 col-md-6">
+                        <h5 class="text-white fw-bold mb-4">Explore</h5>
+                        <ul class="list-unstyled footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="./index1.html">Services</a></li>
+                            <li><a href="./index2.html">Stories</a></li>
+                            <li><a href="./index3.html">Shop</a></li>
+                            <li><a href="./index4.html">Contact</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- COLUMN 3: SERVICES -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="text-white fw-bold mb-4">Capabilities</h5>
+                        <ul class="list-unstyled footer-links">
+                            <li><a href="#">TV Commercials</a></li>
+                            <li><a href="#">Corporate Films</a></li>
+                            <li><a href="#">3D Motion Graphics</a></li>
+                            <li><a href="#">Event Coverage</a></li>
+                            <li><a href="#">Social Media Content</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- COLUMN 4: CONTACT -->
+                    <div class="col-lg-3 col-md-6">
+                        <h5 class="text-white fw-bold mb-4">Find Us</h5>
+                        <ul class="list-unstyled text-white-50 contact-info">
+                            <li class="mb-3 d-flex">
+                                <i class="fa-solid fa-location-dot mt-1 me-3 text-lime"></i>
+                                <span>Olaya Street, King Fahd Rd,<br />Riyadh, Saudi Arabia</span
+                >
+              </li>
+              <li class="mb-3 d-flex">
+                <i class="fa-solid fa-envelope mt-1 me-3 text-lime"></i>
+                <span>hello@molhemon.me</span>
+                            </li>
+                            <li class="mb-3 d-flex">
+                                <i class="fa-solid fa-phone mt-1 me-3 text-lime"></i>
+                                <span>+966 50 000 0000</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- DIVIDER & COPYRIGHT -->
+                <hr class="my-5" style="border-color: rgba(255, 255, 255, 0.1)" />
+
+                <div class="row align-items-center">
+                    <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                        <p class="mb-0 text-white-50 small">
+                            &copy; 2025 Molhemon Agency. All Rights Reserved.
+                        </p>
+                    </div>
+                    <div class="col-md-6 text-center text-md-end">
+                        <a href="#" class="legal-link me-3">Privacy Policy</a>
+                        <a href="#" class="legal-link">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <script src="./Javascript/bootstrap.bundle.min.js"></script>
+        <!-- MAIN JS FILE -->
+        <script src="./Javascript/index4.js"></script>
+</body>
+
+</html>

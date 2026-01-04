@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stories - Molhemon Agency</title>
+    <link rel="icon" href="./Images/Logo.png" />
+
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;600;900&display=swap" rel="stylesheet" />
+
+    <!-- 1. LINK MAIN CSS (Crucial for Variables & Dark Mode) -->
+    <link rel="stylesheet" href="./CSS/bootstrap.min copy.css" />
+    <!-- 2. LINK PAGE CSS -->
+    <link rel="stylesheet" href="./CSS/index.css" />
+    <link rel="stylesheet" href="./CSS/index2.css" />
+</head>
+
+<body>
+    <!-- ================= NAVBAR ================= -->
+    <nav class="custom-navbar d-flex justify-content-between align-items-center">
+        <!-- Logo -->
+        <a class="navbar-brand" href="index.html">
+            <img src="./Images/Molhemon.webp" alt="Logo" onerror="this.style.display='none'" />
+            <span>AGENCY</span>
+        </a>
+
+        <!-- Desktop Links -->
+        <div class="nav-links d-none d-lg-flex align-items-center">
+            <a href="index.html">Home</a>
+            <a href="./index1.html">Services</a>
+            <!-- Active Link -->
+            <a href="./index2.html" style="color: var(--primary-purple) !important">Stories</a
+        >
+        <a href="./index3.html">Shop</a>
+            <a href="./index4.html">Contacts</a>
+        </div>
+
+        <!-- Mobile Toggle -->
+        <div class="d-flex align-items-center gap-3">
+            <div class="theme-btn" style="cursor: pointer" id="themeToggleBtn">
+                <i class="fa-regular fa-moon fa-lg"></i>
+            </div>
+            <button class="btn border-0 d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+          <i class="fa-solid fa-bars fa-xl"></i>
+        </button>
+        </div>
+    </nav>
+
+    <!-- ================= MOBILE MENU ================= -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileMenu">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title fw-bold" style="color: var(--text-main)">
+                MENU
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="./index1.html" class="mobile-nav-link">Services</a>
+            <a href="./index2.html" class="mobile-nav-link" style="color: var(--primary-lime)">Stories</a
+        >
+        <a href="./index3.html" class="mobile-nav-link">Shop</a>
+            <a href="./index4.html" class="mobile-nav-link">Contacts</a>
+        </div>
+    </div>
+
+    <!-- ================= STORIES HERO ================= -->
+    <header class="stories-hero">
+        <div class="container text-center reveal active">
+            <p class="text-uppercase fw-bold ls-2 mb-2" style="color: var(--primary-lime)">
+                Our Portfolio
+            </p>
+            <h1 class="display-1 fw-bold text-white mb-4">VISUAL NARRATIVES</h1>
+
+            <!-- Filter Buttons -->
+            <div class="portfolio-filters mt-5">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="commercial">
+            Commercials
+          </button>
+                <button class="filter-btn" data-filter="documentary">
+            Documentaries
+          </button>
+                <button class="filter-btn" data-filter="music">With out Music</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= PROJECT GALLERY ================= -->
+    <section class="container pb-5" style="margin-top: -50px; position: relative; z-index: 10">
+        <div class="row g-4" id="portfolioGrid">
+            <!-- Project 1 (Commercial) -->
+            <div class="col-lg-6 portfolio-item commercial">
+                <div class="project-card reveal">
+                    <div class="project-img">
+                        <img src="./Images/photo-1492691527719-9d1e07e534b4.jpg" alt="Project 1" />
+                        <div class="project-overlay">
+                            <i class="fa-solid fa-play play-btn"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-cat">Commercial</span>
+                        <h3 class="project-title">Nike: Run The City</h3>
+                        <p class="project-client">Client: Nike Middle East</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2 (Documentary) -->
+            <div class="col-lg-6 portfolio-item documentary">
+                <div class="project-card reveal">
+                    <div class="project-img">
+                        <img src="./Images/photo-1533561797500-4fad4750814e.jpg" alt="Project 2" />
+                        <div class="project-overlay">
+                            <i class="fa-solid fa-play play-btn"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-cat">Documentary</span>
+                        <h3 class="project-title">Voices of the Desert</h3>
+                        <p class="project-client">Client: National Geo</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3 (Music) -->
+            <div class="col-lg-4 portfolio-item music">
+                <div class="project-card reveal">
+                    <div class="project-img vertical">
+                        <img src="./Images/empty.jpg" alt="Project 3" />
+                        <div class="project-overlay">
+                            <i class="fa-solid fa-play play-btn"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-cat">Music Video</span>
+                        <h3 class="project-title">Neon Nights</h3>
+                        <p class="project-client">Artist: The Weekend</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4 (Commercial) -->
+            <div class="col-lg-8 portfolio-item commercial">
+                <div class="project-card reveal">
+                    <div class="project-img vertical">
+                        <img src="./Images/photo-1550745165-9bc0b252726f.jpg" alt="Project 4" />
+                        <div class="project-overlay">
+                            <i class="fa-solid fa-play play-btn"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-cat">Commercial</span>
+                        <h3 class="project-title">Future Tech Launch</h3>
+                        <p class="project-client">Client: Samsung</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 5 (Music) -->
+            <div class="col-lg-6 portfolio-item music">
+                <div class="project-card reveal">
+                    <div class="project-img">
+                        <img src="./Images/laptop-computer.jpg" alt="Project 5" />
+                        <div class="project-overlay">
+                            <i class="fa-solid fa-play play-btn"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-cat">Discover similar</span>
+                        <h3 class="project-title">Rhythm & Soul</h3>
+                        <p class="project-client">Artist: H.E.R</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 6 (Documentary) -->
+            <div class="col-lg-6 portfolio-item documentary">
+                <div class="project-card reveal">
+                    <div class="project-img">
+                        <img src="./Images/photo-1542204165-65bf26472b9b.jpg" alt="Project 6" />
+                        <div class="project-overlay">
+                            <i class="fa-solid fa-play play-btn"></i>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <span class="project-cat">Documentary</span>
+                        <h3 class="project-title">Urban Origins</h3>
+                        <p class="project-client">Client: Red Bull</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= FEATURED QUOTE ================= -->
+    <section class="py-5" style="background-color: var(--card-bg)">
+        <div class="container text-center reveal">
+            <i class="fa-solid fa-quote-left fa-3x mb-4" style="color: var(--primary-lime)"></i>
+            <h2 class="display-6 fw-bold fst-italic" style="color: var(--text-main); max-width: 800px; margin: 0 auto">
+                "Every frame is a painting, every cut is a heartbeat. We don't just make videos, we engineer feelings."
+            </h2>
+            <p class="mt-4 text-uppercase fw-bold ls-2" style="color: var(--primary-purple)">
+                The Molhemon Philosophy
+            </p>
+        </div>
+    </section>
+
+    <!-- ================= 1. FEATURED CASE STUDY (Deep Dive) ================= -->
+    <section class="case-study-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0 reveal">
+                    <p class="text-lime fw-bold text-uppercase ls-2 mb-2">
+                        Featured Project
+                    </p>
+                    <h2 class="display-4 fw-bold text-white mb-4">
+                        THE RED BULL<br />DESERT RUN
+                    </h2>
+                    <p class="text-white-50 mb-4">
+                        We were tasked with capturing the raw intensity of the toughest off-road race in Saudi Arabia. Over 3 days, our crew braved sandstorms and 45°C heat to deliver a high-octane documentary that redefined sports coverage in the region.
+                    </p>
+
+                    <div class="row g-4 mb-4">
+                        <div class="col-4">
+                            <h3 class="text-white fw-bold">4.2M</h3>
+                            <p class="small text-light text-uppercase">Views</p>
+                        </div>
+                        <div class="col-4">
+                            <h3 class="text-white fw-bold">12%</h3>
+                            <p class="small text-light text-uppercase">CTR</p>
+                        </div>
+                        <div class="col-4">
+                            <h3 class="text-white fw-bold">3</h3>
+                            <p class="small text-light text-uppercase">Awards</p>
+                        </div>
+                    </div>
+
+                    <button class="btn btn-outline-light rounded-pill px-4">
+              Read Full Story
+            </button>
+                </div>
+
+                <div class="col-lg-6 reveal">
+                    <div class="case-study-img">
+                        <img src="./Images/photo-1541447271487-09612b3f49f7.avif" alt="Case Study" />
+                        <div class="play-floating">
+                            <i class="fa-solid fa-play"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 2. BEHIND THE SCENES (Gallery) ================= -->
+    <section class="bts-section">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-end mb-5 reveal">
+                <div>
+                    <h4 class="fw-bold" style="color: var(--primary-lime)">
+                        Unfiltered
+                    </h4>
+                    <h2 class="display-5 fw-bold text-white">BEHIND THE SCENES</h2>
+                </div>
+                <div class="d-none d-md-block">
+                    <a href="#" class="text-white text-decoration-none">Follow us on Instagram
+              <i class="fa-solid fa-arrow-right ms-2 text-lime"></i
+            ></a>
+                </div>
+            </div>
+
+            <div class="row g-3">
+                <!-- BTS 1 -->
+                <div class="col-md-4 reveal">
+                    <div class="bts-card">
+                        <img src="./Images/photo-1626814026160-2237a95fc5a0.avif" alt="On Set" />
+                        <div class="bts-overlay">
+                            <span class="badge bg-lime text-dark">ON SET</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- BTS 2 -->
+                <div class="col-md-4 reveal" style="margin-top: 30px">
+                    <!-- Offset layout -->
+                    <div class="bts-card">
+                        <img src="./Images/contemporary.jpg" alt="Editing Room" />
+                        <div class="bts-overlay">
+                            <span class="badge bg-purple text-white">POST-PROD</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- BTS 3 -->
+                <div class="col-md-4 reveal">
+                    <div class="bts-card">
+                        <img src="./Images/drone.jpg" alt="Drone Shot" />
+                        <div class="bts-overlay">
+                            <span class="badge bg-lime text-dark">AERIAL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 3. START PROJECT CTA ================= -->
+    <section class="project-cta-section">
+        <div class="container">
+            <div class="cta-banner reveal">
+                <div class="row align-items-center">
+                    <div class="col-lg-7">
+                        <h2 class="fw-bold text-white mb-2">Have a story to tell?</h2>
+                        <p class="text-white-50 mb-0">
+                            Let's create something that breaks the internet.
+                        </p>
+                    </div>
+                    <div class="col-lg-5 text-lg-end mt-4 mt-lg-0">
+                        <button class="btn btn-lime btn-lg rounded-pill px-5">
+                Start Your Project
+              </button>
+                    </div>
+                </div>
+                <!-- Decorative Circle -->
+                <div class="cta-deco"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="./Javascript/bootstrap.bundle.min.js"></script>
+    <script src="./Javascript/index2.js"></script>
+</body>
+
+</html>

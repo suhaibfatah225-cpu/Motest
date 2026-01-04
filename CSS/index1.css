@@ -1,0 +1,362 @@
+.services-hero {
+    height: 60vh;
+    min-height: 400px;
+    background: url("../Images/Background.png") no-repeat center center;
+    background-size: cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.services-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient( to bottom, rgba(0, 0, 0, 0.6), var(--bg-color, #f8f9fa));
+    z-index: 1;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.service-box {
+    background-color: var(--card-bg, #fff);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    border-radius: 20px;
+    padding: 40px 30px;
+    transition: all 0.4s ease;
+    height: 100%;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 30px var(--shadow-color, rgba(0, 0, 0, 0.1));
+}
+
+body.dark-mode .service-box {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.service-box:hover {
+    transform: translateY(-10px);
+    border-bottom: 5px solid var(--primary-lime, #cddc39);
+}
+
+.service-icon {
+    font-size: 3rem;
+    color: var(--primary-lime, #cddc39);
+    margin-bottom: 25px;
+    display: inline-block;
+    transition: transform 0.3s;
+}
+
+.service-box:hover .service-icon {
+    transform: scale(1.2) rotate(-10deg);
+}
+
+.service-title {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 800;
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: var(--text-main, #1a1a1a);
+}
+
+.service-desc {
+    color: var(--text-secondary, #666);
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.learn-more-link {
+    text-decoration: none;
+    color: var(--primary-purple, #3b2d68);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+body.dark-mode .learn-more-link {
+    color: var(--primary-lime, #cddc39);
+}
+
+.learn-more-link i {
+    transition: margin 0.3s;
+}
+
+.learn-more-link:hover i {
+    margin-left: 10px;
+}
+
+.tech-specs {
+    background-color: var(--card-bg, #fff);
+    padding: 80px 0;
+    margin-top: 80px;
+}
+
+.workflow-section {
+    padding: 100px 0;
+    background-color: var(--bg-color);
+}
+
+.icon-circle {
+    width: 80px;
+    height: 80px;
+    background-color: var(--card-bg);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    font-size: 2rem;
+    color: var(--primary-purple);
+    border: 2px solid var(--primary-lime);
+    position: relative;
+    z-index: 2;
+    transition: transform 0.3s;
+}
+
+.workflow-card:hover .icon-circle {
+    background-color: var(--primary-purple);
+    color: #fff;
+    transform: scale(1.1);
+}
+
+.workflow-line {
+    position: absolute;
+    top: 40px;
+    left: 15%;
+    width: 70%;
+    height: 2px;
+    background: repeating-linear-gradient(to right, var(--primary-lime) 0, var(--primary-lime) 10px, transparent 10px, transparent 20px);
+    opacity: 0.5;
+}
+
+.pricing-section {
+    padding: 100px 0;
+    background-color: #000;
+}
+
+.pricing-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 40px;
+    border-radius: 20px;
+    transition: transform 0.3s;
+    height: 100%;
+}
+
+.pricing-card.featured {
+    background: linear-gradient(145deg, var(--primary-purple), #241a45);
+    border: 1px solid var(--primary-lime);
+    transform: scale(1.05);
+    position: relative;
+    z-index: 2;
+}
+
+.pricing-card:hover {
+    transform: translateY(-10px);
+}
+
+.price-text {
+    font-size: 3rem;
+    font-weight: 800;
+    color: var(--primary-lime);
+    margin: 20px 0;
+}
+
+.btn-lime {
+    background-color: var(--primary-lime);
+    color: #000;
+    font-weight: 700;
+}
+
+.btn-lime:hover {
+    background-color: #dce775;
+}
+
+.bg-lime {
+    background-color: var(--primary-lime) !important;
+}
+
+.text-lime {
+    color: var(--primary-lime) !important;
+}
+
+.faq-section {
+    padding: 100px 0;
+    background-color: var(--bg-color);
+}
+
+.custom-accordion .accordion-item {
+    background: var(--card-bg);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px;
+    border-radius: 10px !important;
+    overflow: hidden;
+}
+
+.custom-accordion .accordion-button {
+    background-color: var(--card-bg);
+    color: var(--text-main);
+    font-weight: 700;
+    box-shadow: none;
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+    background-color: var(--primary-purple);
+    color: #fff;
+}
+
+.custom-accordion .accordion-body {
+    color: var(--text-secondary);
+}
+
+body.dark-mode .custom-accordion .accordion-item {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.impact-section {
+    padding: 80px 0;
+    background-color: #000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.text-lime {
+    color: var(--primary-lime) !important;
+}
+
+.ls-1 {
+    letter-spacing: 1px;
+}
+
+.client-logo {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.client-logo:hover {
+    opacity: 1 !important;
+    color: var(--primary-lime) !important;
+    transform: scale(1.1);
+}
+
+.testimonials-section {
+    padding: 100px 0;
+    background-color: var(--bg-color);
+}
+
+.testimonial-card {
+    background: var(--card-bg);
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px var(--shadow-color);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    height: 100%;
+    transition: transform 0.3s;
+}
+
+body.dark-mode .testimonial-card {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.quote-icon {
+    font-size: 2rem;
+    color: var(--primary-purple);
+    margin-bottom: 20px;
+}
+
+.review-text {
+    font-style: italic;
+    color: var(--text-secondary);
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+.client-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--primary-lime);
+}
+
+
+/* --- 6. Team Section --- */
+
+.team-section {
+    padding: 100px 0;
+    background-color: #050505;
+    /* Deep dark background */
+}
+
+.team-card {
+    position: relative;
+    overflow: hidden;
+}
+
+.team-img-wrapper {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    height: 400px;
+}
+
+.team-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+    filter: grayscale(100%);
+    /* Cool cinematic effect */
+}
+
+.team-card:hover .team-img-wrapper img {
+    transform: scale(1.1);
+    filter: grayscale(0%);
+    /* Color on hover */
+}
+
+
+/* Social icons overlay on hover */
+
+.team-social {
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+}
+
+.team-card:hover .team-social {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.team-social a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: var(--primary-lime);
+    color: #000;
+    border-radius: 50%;
+    margin: 0 5px;
+    text-decoration: none;
+    transition: background 0.2s;
+}
+
+.team-social a:hover {
+    background: #fff;
+}

@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services - Molhemon Agency</title>
+
+    <!-- Bootstrap CDN (Use this to ensure it works, or fix your local file name) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- FontAwesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@400;600;900&display=swap" rel="stylesheet" />
+
+    <!-- 1. LINK MAIN CSS (For Variables & Navbar) -->
+    <link rel="stylesheet" href="./CSS/index.css" />
+    <!-- 2. LINK PAGE SPECIFIC CSS -->
+    <link rel="stylesheet" href="./CSS/index1.css" />
+</head>
+
+<body>
+    <!-- ================= NAVBAR ================= -->
+    <nav class="custom-navbar d-flex justify-content-between align-items-center">
+        <!-- Logo -->
+        <a class="navbar-brand" href="index.html">
+            <img src="./Images/Molhemon.webp" alt="Logo" onerror="this.style.display='none'" />
+            <span>AGENCY</span>
+        </a>
+
+        <!-- Desktop Links -->
+        <div class="nav-links d-none d-lg-flex align-items-center">
+            <a href="index.html">Home</a>
+            <a href="./index1.html" style="color: var(--primary-purple) !important">Services</a
+        >
+        <a href="./index2.html">Stories</a>
+            <a href="./index3.html">Shop</a>
+            <a href="./index4.html">Contacts</a>
+        </div>
+
+        <!-- Right Side: Mobile Toggle & Theme Icon -->
+        <div class="d-flex align-items-center gap-3">
+            <div class="theme-btn" style="cursor: pointer" id="themeToggleBtn">
+                <i class="fa-regular fa-moon fa-lg"></i>
+            </div>
+            <button class="btn border-0 d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu">
+          <i class="fa-solid fa-bars fa-xl"></i>
+        </button>
+        </div>
+    </nav>
+
+    <!-- ================= MOBILE MENU ================= -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="mobileMenu">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title fw-bold" style="color: var(--text-main)">
+                MENU
+            </h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+        </div>
+        <div class="offcanvas-body">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="./index1.html" class="mobile-nav-link" style="color: var(--primary-lime)">Services</a
+        >
+        <a href="./index2.html" class="mobile-nav-link">Stories</a>
+            <a href="./index3.html" class="mobile-nav-link">Shop</a>
+            <a href="./index4.html" class="mobile-nav-link">Contacts</a>
+        </div>
+    </div>
+
+    <!-- ================= HERO SECTION ================= -->
+    <header class="services-hero">
+        <div class="container hero-content reveal active">
+            <h4 class="text-uppercase fw-bold mb-3" style="color: var(--primary-lime)">
+                Our Expertise
+            </h4>
+            <p class="lead text-white-50 mx-auto" style="max-width: 700px">
+                From high-end commercials to immersive motion graphics, we provide full-spectrum production services tailored to elevate your brand.
+            </p>
+        </div>
+    </header>
+
+    <!-- ================= SERVICES GRID ================= -->
+    <section class="container pb-5">
+        <div class="row g-4">
+            <!-- Service 1 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="service-box reveal">
+                    <i class="fa-solid fa-film service-icon"></i>
+                    <h3 class="service-title">TV Commercials</h3>
+                    <p class="service-desc">
+                        Cinematic TV spots designed to grab attention immediately. We handle scripting, casting, shooting, and broadcast delivery.
+                    </p>
+                    <a href="#" class="learn-more-link">View Portfolio <i class="fa-solid fa-arrow-right"></i
+            ></a>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="service-box reveal">
+                    <i class="fa-solid fa-photo-film service-icon"></i>
+                    <h3 class="service-title">Documentaries</h3>
+                    <p class="service-desc">
+                        Tell your brand's story with depth. Our documentary team specializes in interviews and narrative-driven content.
+                    </p>
+                    <a href="#" class="learn-more-link">View Portfolio <i class="fa-solid fa-arrow-right"></i
+            ></a>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="service-box reveal">
+                    <i class="fa-solid fa-chart-pie service-icon"></i>
+                    <h3 class="service-title">Motion Graphics</h3>
+                    <p class="service-desc">
+                        2D and 3D animations that simplify complex ideas. Perfect for explainer videos, logo reveals, and UI/UX showcases.
+                    </p>
+                    <a href="#" class="learn-more-link">View Portfolio <i class="fa-solid fa-arrow-right"></i
+            ></a>
+                </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="service-box reveal">
+                    <i class="fa-solid fa-wand-magic-sparkles service-icon"></i>
+                    <h3 class="service-title">VFX & Editing</h3>
+                    <p class="service-desc">
+                        World-class post-production. Color grading, compositing, and sound design to give your footage that Hollywood polish.
+                    </p>
+                    <a href="#" class="learn-more-link">View Portfolio <i class="fa-solid fa-arrow-right"></i
+            ></a>
+                </div>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="service-box reveal">
+                    <i class="fa-solid fa-hashtag service-icon"></i>
+                    <h3 class="service-title">Social Content</h3>
+                    <p class="service-desc">
+                        High-energy vertical videos for Reels, TikTok, and Shorts. Optimized for mobile viewing and high engagement rates.
+                    </p>
+                    <a href="#" class="learn-more-link">View Portfolio <i class="fa-solid fa-arrow-right"></i
+            ></a>
+                </div>
+            </div>
+
+            <!-- Service 6 -->
+            <div class="col-md-6 col-lg-4">
+                <div class="service-box reveal">
+                    <i class="fa-solid fa-bullhorn service-icon"></i>
+                    <h3 class="service-title">Live Coverage</h3>
+                    <p class="service-desc">
+                        Professional multi-cam coverage for events, conferences, and launches, including real-time streaming capabilities.
+                    </p>
+                    <a href="#" class="learn-more-link">View Portfolio <i class="fa-solid fa-arrow-right"></i
+            ></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= TECH SPECS / EQUIPMENT ================= -->
+    <section class="tech-specs">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-5 mb-4 mb-lg-0">
+                    <h4 class="fw-bold" style="color: var(--primary-lime)">
+                        Our Arsenal
+                    </h4>
+                    <h2 class="display-5 fw-bold mb-3" style="color: var(--text-main)">
+                        CINEMA GRADE<br />EQUIPMENT
+                    </h2>
+                    <p style="color: var(--text-secondary)">
+                        We don't compromise on quality. Our agency owns its gear, ensuring availability and reliability for every shoot.
+                    </p>
+                    <ul class="list-unstyled mt-4" style="color: var(--text-main)">
+                        <li class="mb-2">
+                            <i class="fa-solid fa-check me-2" style="color: var(--primary-purple)"></i> RED Komodo & ARRI Alexa Mini
+                        </li>
+                        <li class="mb-2">
+                            <i class="fa-solid fa-check me-2" style="color: var(--primary-purple)"></i> Cookie & Master Prime Lenses
+                        </li>
+                        <li class="mb-2">
+                            <i class="fa-solid fa-check me-2" style="color: var(--primary-purple)"></i> FPV Drones & Heavy Lifters
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-lg-7">
+                    <div class="row g-2">
+                        <!-- Placeholder for Gear Images -->
+                        <div class="col-6">
+                            <img src="./Images/beautiful.jpg" class="img-fluid rounded-3" style="height: 300px; object-fit: cover; width: 100%" />
+                        </div>
+                        <div class="col-6">
+                            <img src="https://images.unsplash.com/photo-1518623489648-a173ef7824f3?q=80&w=2662" class="img-fluid rounded-3" style="height: 300px; object-fit: cover; width: 100%" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= 1. THE WORKFLOW (How We Work) ================= -->
+    <section class="workflow-section">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <h4 class="fw-bold" style="color: var(--primary-lime)">
+                    Our Process
+                </h4>
+                <h2 class="display-5 fw-bold" style="color: var(--text-main)">
+                    SIMPLE & SEAMLESS
+                </h2>
+            </div>
+
+            <div class="row g-4 position-relative">
+                <!-- Connecting Line (Desktop Only) -->
+                <div class="workflow-line d-none d-lg-block"></div>
+
+                <!-- Step 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="workflow-card text-center reveal">
+                        <div class="icon-circle">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+                        <h4 class="mt-4 fw-bold" style="color: var(--text-main)">
+                            Discovery
+                        </h4>
+                        <p class="small">
+                            We dive deep into your brand values to create a concept that resonates.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="workflow-card text-center reveal">
+                        <div class="icon-circle">
+                            <i class="fa-solid fa-video"></i>
+                        </div>
+                        <h4 class="mt-4 fw-bold" style="color: var(--text-main)">
+                            Production
+                        </h4>
+                        <p class="small">
+                            Lights, camera, action. Our crew captures cinematic footage using RED/ARRI gear.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="workflow-card text-center reveal">
+                        <div class="icon-circle">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </div>
+                        <h4 class="mt-4 fw-bold" style="color: var(--text-main)">
+                            Magic
+                        </h4>
+                        <p class="small">
+                            Editing, VFX, color grading, and sound design. Where the story comes alive.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="workflow-card text-center reveal">
+                        <div class="icon-circle">
+                            <i class="fa-solid fa-rocket"></i>
+                        </div>
+                        <h4 class="mt-4 fw-bold" style="color: var(--text-main)">
+                            Launch
+                        </h4>
+                        <p class="small">
+                            Final delivery in all formats (16:9, 9:16) ready to explode on social media.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 2. PRICING PACKAGES ================= -->
+    <section class="pricing-section">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <h4 class="fw-bold" style="color: var(--primary-lime)">Investment</h4>
+                <h2 class="display-5 fw-bold text-white">CHOOSE YOUR TIER</h2>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+                <!-- Plan 1: Starter -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="pricing-card reveal">
+                        <h5 class="text-white-50 text-uppercase">Social Starter</h5>
+                        <h2 class="price-text">$2,500</h2>
+                        <hr style="border-color: rgba(255, 255, 255, 0.1)" />
+                        <ul class="list-unstyled text-white-50 mb-4">
+                            <li class="mb-2">
+                                <i class="fa-solid fa-check text-lime me-2"></i> 1 Day Shoot
+                            </li>
+                            <li class="mb-2">
+                                <i class="fa-solid fa-check text-lime me-2"></i> 1 Camera Operator
+                            </li>
+                            <li class="mb-2">
+                                <i class="fa-solid fa-check text-lime me-2"></i> 3 Social Reels (15-30s)
+                            </li>
+                            <li class="mb-2">
+                                <i class="fa-solid fa-check text-lime me-2"></i> Basic Editing
+                            </li>
+                        </ul>
+                        <button class="btn btn-outline-light w-100 rounded-pill">
+                Select Plan
+              </button>
+                    </div>
+                </div>
+
+                <!-- Plan 2: Professional (Popular) -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="pricing-card featured reveal">
+                        <span class="badge bg-lime text-dark mb-3">MOST POPULAR</span>
+                        <h5 class="text-white text-uppercase">Commercial Pro</h5>
+                        <h2 class="price-text text-white">$7,500</h2>
+                        <hr style="border-color: rgba(255, 255, 255, 0.2)" />
+                        <ul class="list-unstyled text-white mb-4">
+                            <li class="mb-2">
+                                <i class="fa-solid fa-check text-lime me-2"></i> 2 Day Shoot
+                            </li>
+                            <li class="mb-2">
+                                <i class="fa-solid fa-check text-lime me-2"></i> Full Crew (Director, DP)
+                            </li>
+                            <li class="mb-2">
+                                <i class="fa-solid fa-check text-lime me-2"></i> 1 Hero Ad (60s) + 5 Cuts
+                            </li>
+                            <li class="mb-2">
+                                <i class="fa-solid fa-check text-lime me-2"></i> Advanced VFX & Sound
+                            </li>
+                        </ul>
+                        <button class="btn btn-lime w-100 rounded-pill">
+                Select Plan
+              </button>
+                    </div>
+                </div>
+
+                <!-- Plan 3: Enterprise -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="pricing-card reveal">
+                        <h5 class="text-white-50 text-uppercase">Full Campaign</h5>
+                        <h2 class="price-text">$15,000+</h2>
+                        <hr style="border-color: rgba(255, 255, 255, 0.1)" />
+                        <ul class="list-unstyled text-white-50 mb-4">
+                            <li class="mb-2">
+                                <i class="fa-solid fa-check text-lime me-2"></i> Multi-Location Shoot
+                            </li>
+                            <li class="mb-2">
+                                <i class="fa-solid fa-check text-lime me-2"></i> Scriptwriting & Storyboard
+                            </li>
+                            <li class="mb-2">
+                                <i class="fa-solid fa-check text-lime me-2"></i> Casting & Location Scouting
+                            </li>
+                            <li class="mb-2">
+                                <i class="fa-solid fa-check text-lime me-2"></i> Monthly Content Retainer
+                            </li>
+                        </ul>
+                        <button class="btn btn-outline-light w-100 rounded-pill">
+                Contact Us
+              </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 3. FAQ SECTION ================= -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="text-center mb-5 reveal">
+                        <h2 class="fw-bold" style="color: var(--text-main)">
+                            Frequently Asked Questions
+                        </h2>
+                    </div>
+
+                    <div class="accordion custom-accordion" id="servicesFAQ">
+                        <!-- Item 1 -->
+                        <div class="accordion-item reveal">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                    How long does a typical project take?
+                  </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#servicesFAQ">
+                                <div class="accordion-body">
+                                    For the "Social Starter", we usually deliver within 1 week of shooting. For larger commercials ("Commercial Pro"), the timeline is typically 3-5 weeks from concept to final delivery to allow for high-end post-production.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 2 -->
+                        <div class="accordion-item reveal">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                    Do you handle the scriptwriting?
+                  </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#servicesFAQ">
+                                <div class="accordion-body">
+                                    Yes! We have an in-house creative team. For our Professional and Enterprise plans, we handle the entire pre-production phase including concept development, scriptwriting, and storyboarding.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Item 3 -->
+                        <div class="accordion-item reveal">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                    Do I get the raw footage?
+                  </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#servicesFAQ">
+                                <div class="accordion-body">
+                                    Typically, we deliver the final polished video files. However, raw footage buyouts are available as an add-on service if you have an internal team that wants to rework the content later.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ================= 4. IMPACT & CLIENTS ================= -->
+    <section class="impact-section">
+        <div class="container">
+            <!-- Stats Row -->
+            <div class="row text-center mb-5 gx-5">
+                <div class="col-6 col-md-3 mb-4 mb-md-0 reveal">
+                    <h2 class="display-4 fw-bold text-lime">500+</h2>
+                    <p class="text-white-50 text-uppercase small ls-1">
+                        Projects Completed
+                    </p>
+                </div>
+                <div class="col-6 col-md-3 mb-4 mb-md-0 reveal">
+                    <h2 class="display-4 fw-bold text-lime">50M+</h2>
+                    <p class="text-white-50 text-uppercase small ls-1">
+                        Views Generated
+                    </p>
+                </div>
+                <div class="col-6 col-md-3 reveal">
+                    <h2 class="display-4 fw-bold text-lime">98%</h2>
+                    <p class="text-white-50 text-uppercase small ls-1">
+                        Client Retention
+                    </p>
+                </div>
+                <div class="col-6 col-md-3 reveal">
+                    <h2 class="display-4 fw-bold text-lime">15</h2>
+                    <p class="text-white-50 text-uppercase small ls-1">
+                        Industry Awards
+                    </p>
+                </div>
+            </div>
+
+            <hr class="opacity-25 my-5" />
+
+            <!-- Clients Grid -->
+            <div class="row align-items-center justify-content-center text-center g-5 reveal">
+                <div class="col-12 mb-3">
+                    <h5 class="text-white opacity-50">TRUSTED BY VISIONARIES</h5>
+                </div>
+                <div class="col-6 col-md-2">
+                    <i class="fa-brands fa-google fa-2x text-white opacity-50 client-logo"></i>
+                </div>
+                <div class="col-6 col-md-2">
+                    <i class="fa-brands fa-amazon fa-2x text-white opacity-50 client-logo"></i>
+                </div>
+                <div class="col-6 col-md-2">
+                    <i class="fa-brands fa-spotify fa-2x text-white opacity-50 client-logo"></i>
+                </div>
+                <div class="col-6 col-md-2">
+                    <i class="fa-brands fa-amazon-pay fa-2x text-white opacity-50 client-logo"></i>
+                </div>
+                <div class="col-6 col-md-2">
+                    <i class="fa-brands fa-apple fa-2x text-white opacity-50 client-logo"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 5. TESTIMONIALS (Stories) ================= -->
+    <section class="testimonials-section">
+        <div class="container">
+            <div class="text-center mb-5 reveal">
+                <h4 class="fw-bold" style="color: var(--primary-lime)">
+                    Client Stories
+                </h4>
+                <h2 class="display-5 fw-bold" style="color: var(--text-main)">
+                    DON'T JUST TAKE OUR<br />WORD FOR IT
+                </h2>
+            </div>
+
+            <div class="row g-4">
+                <!-- Review 1 -->
+                <div class="col-md-4">
+                    <div class="testimonial-card reveal">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p class="review-text">
+                            "Molhemon transformed our boring corporate brief into a cinematic masterpiece. The engagement on our social channels tripled overnight."
+                        </p>
+                        <div class="d-flex align-items-center mt-4">
+                            <img src="./Images/Clint1.avif" class="client-avatar" />
+                            <div class="ms-3">
+                                <h6 class="mb-0 fw-bold" style="color: var(--text-main)">
+                                    Sarah Johnson
+                                </h6>
+                                <small class=" ">CMO, TechFlow</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="col-md-4">
+                    <div class="testimonial-card reveal" style="transform: translateY(-15px)">
+                        <!-- Staggered look -->
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p class="review-text">
+                            "The team is incredibly professional. They handled the casting, location scouting, and post-production seamlessly. Worth every penny."
+                        </p>
+                        <div class="d-flex align-items-center mt-4">
+                            <img src="./Images/Clint2.webp" class="client-avatar" />
+                            <div class="ms-3">
+                                <h6 class="mb-0 fw-bold" style="color: var(--text-main)">
+                                    David Chen
+                                </h6>
+                                <small class=" ">Founder, Urban Eats</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="col-md-4">
+                    <div class="testimonial-card reveal">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p class="review-text">
+                            "We hired them for the 'Social Starter' package but upgraded to Enterprise immediately. Their visual style is exactly what our brand needed."
+                        </p>
+                        <div class="d-flex align-items-center mt-4">
+                            <img src="./Images/Clint3.webp" class="client-avatar" />
+                            <div class="ms-3">
+                                <h6 class="mb-0 fw-bold" style="color: var(--text-main)">
+                                    Layla Al-Omari
+                                </h6>
+                                <small class=" ">Director, Mode Fashion</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 6. MEET THE TEAM ================= -->
+    <section class="team-section">
+        <div class="container">
+            <div class="row align-items-center mb-5">
+                <div class="col-md-6 reveal">
+                    <h4 class="fw-bold" style="color: var(--primary-lime)">
+                        The Creators
+                    </h4>
+                    <h2 class="display-5 fw-bold text-white">
+                        MEET THE MINDS<br />BEHIND THE LENS
+                    </h2>
+                </div>
+                <div class="col-md-6 text-md-end reveal">
+                    <button class="btn btn-outline-light rounded-pill px-4">
+              Join Our Team
+            </button>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <!-- Member 1 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="team-card reveal">
+                        <div class="team-img-wrapper">
+                            <img src="./Images/Clint4.jpg" alt="Director" />
+                            <div class="team-social">
+                                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-info mt-3">
+                            <h4 class="fw-bold text-white mb-0">Ahmed Ali</h4>
+                            <p class="text-lime small text-uppercase ls-1">
+                                Creative Director
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Member 2 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="team-card reveal">
+                        <div class="team-img-wrapper">
+                            <img src="./Images/Clint6.webp" alt="Editor" />
+                            <div class="team-social">
+                                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="#"><i class="fa-brands fa-vimeo"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-info mt-3">
+                            <h4 class="fw-bold text-white mb-0">Ali Smith</h4>
+                            <p class="text-lime small text-uppercase ls-1">
+                                Lead Cinematographer
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Member 3 -->
+                <div class="col-md-4 col-sm-6">
+                    <div class="team-card reveal">
+                        <div class="team-img-wrapper">
+                            <img src="./Images/Clint5.webp" alt="VFX" />
+                            <div class="team-social">
+                                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                                <a href="#"><i class="fa-brands fa-behance"></i></a>
+                            </div>
+                        </div>
+                        <div class="team-info mt-3">
+                            <h4 class="fw-bold text-white mb-0">Omar Khalid</h4>
+                            <p class="text-lime small text-uppercase ls-1">
+                                VFX Supervisor
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./Javascript/index1.js"></script>
+</body>
+
+</html>

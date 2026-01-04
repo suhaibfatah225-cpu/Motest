@@ -1,0 +1,1357 @@
+:root {
+    /* Brand Colors */
+    --primary-purple: #3b2d68;
+    --primary-lime: #cddc39;
+    /* Light Mode Defaults */
+    --bg-color: #f8f9fa;
+    --section-bg: #ffffff;
+    --text-main: #1a1a1a;
+    --text-secondary: #666666;
+    --card-bg: #ffffff;
+    --glass-bg: rgba(255, 255, 255, 0.65);
+    --nav-text: #1a1a1a;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --invert-value: 0;
+    /* For icons */
+}
+
+
+/* Dark Mode Overrides */
+
+body.dark-mode {
+    --bg-color: #121212;
+    --section-bg: #121212;
+    --text-main: #f0f0f0;
+    --text-secondary: #b0b0b0;
+    --card-bg: #1e1e1e;
+    --glass-bg: rgba(0, 0, 0, 0.65);
+    --nav-text: #ffffff;
+    --shadow-color: rgba(0, 0, 0, 0.5);
+    --invert-value: 1;
+}
+
+
+/* =========================================
+    2. BASE STYLES
+    ========================================= */
+
+body,
+html {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+/* =========================================
+    3. NAVBAR
+    ========================================= */
+
+
+/* =========================================
+   1. THEME VARIABLES & SETUP
+   ========================================= */
+
+:root {
+    /* --- LIGHT MODE (Default) --- */
+    --primary-purple: #3b2d68;
+    --primary-lime: #cddc39;
+    --bg-color: #f8f9fa;
+    /* Body Background */
+    --glass-bg: rgba(255, 255, 255, 0.75);
+    /* Navbar Background */
+    --nav-text: #1a1a1a;
+    /* Navbar Text Color */
+    --text-main: #1a1a1a;
+    /* General Text */
+    --card-bg: #ffffff;
+    /* Card Background */
+    --shadow-color: rgba(0, 0, 0, 0.1);
+    --invert-value: 0;
+    /* For icons like the Close button */
+}
+
+
+/* --- DARK MODE OVERRIDES --- */
+
+body.dark-mode {
+    --bg-color: #121212;
+    --glass-bg: rgba(30, 30, 30, 0.85);
+    /* Darker glass */
+    --nav-text: #ffffff;
+    --text-main: #f0f0f0;
+    --card-bg: #1e1e1e;
+    --shadow-color: rgba(0, 0, 0, 0.5);
+    --invert-value: 1;
+    /* Inverts black icons to white */
+}
+
+
+/* =========================================
+   2. NAVBAR STYLES
+   ========================================= */
+
+.custom-navbar {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 90%;
+    max-width: 1300px;
+    z-index: 1000;
+    /* Uses the variable defined above */
+    background: var(--glass-bg);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 50px;
+    padding: 10px 30px;
+    box-shadow: 0 4px 20px var(--shadow-color);
+    /* Smooth color transition */
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+/* Brand & Links Colors */
+
+.navbar-brand,
+.nav-links a {
+    color: var(--nav-text) !important;
+    /* Forces color change */
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.navbar-brand img {
+    height: 40px;
+    width: auto;
+}
+
+.nav-links a {
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    padding: 0 15px;
+}
+
+.nav-links a:hover {
+    color: var(--primary-purple) !important;
+}
+
+
+/* Theme Toggle Button */
+
+.theme-btn {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: var(--nav-text);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.theme-btn:hover {
+    background-color: rgba(128, 128, 128, 0.2);
+}
+
+
+/* Hamburger Icon Color */
+
+.fa-bars {
+    color: var(--nav-text);
+}
+
+
+/* Mobile Responsive Fixes */
+
+@media (max-width: 991px) {
+    .custom-navbar {
+        width: 95%;
+        top: 10px;
+        padding: 8px 20px;
+    }
+}
+
+
+/* =========================================
+   MOBILE MENU FIXES
+   ========================================= */
+
+.offcanvas {
+    /* Use theme variable so it changes color in dark mode */
+    background-color: var(--section-bg);
+    /* Full screen feel */
+    height: 100vh;
+}
+
+.offcanvas-header {
+    padding: 20px 30px;
+}
+
+
+/* Ensure the X button is visible in dark mode */
+
+.btn-close {
+    filter: invert(var(--invert-value));
+    opacity: 1;
+}
+
+.offcanvas-body {
+    /* Flexbox to center everything */
+    display: flex;
+    flex-direction: column;
+    /* Stack vertically */
+    justify-content: center;
+    /* Center vertical */
+    align-items: center;
+    /* Center horizontal */
+    padding-bottom: 100px;
+    /* Lift text slightly */
+}
+
+.mobile-nav-link {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2rem;
+    /* Large, easy to tap text */
+    font-weight: 900;
+    color: var(--text-main);
+    /* Theme text color */
+    text-decoration: none;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    /* Space between items */
+    transition: color 0.3s, transform 0.3s;
+}
+
+.mobile-nav-link:hover {
+    color: var(--primary-lime);
+    transform: scale(1.1);
+    /* Slight grow on hover */
+}
+
+
+/* =========================================
+   RESPONSIVE NAVBAR & MOBILE MENU
+   ========================================= */
+
+
+/* 1. Navbar Adjustments for Mobile */
+
+@media (max-width: 991px) {
+    .custom-navbar {
+        width: 95%;
+        /* Wider on mobile */
+        top: 10px;
+        /* Closer to top */
+        padding: 8px 20px;
+        /* Smaller padding */
+    }
+    .navbar-brand img {
+        height: 32px;
+        /* Smaller logo */
+    }
+    .navbar-brand span {
+        font-size: 0.9rem;
+        /* Smaller text */
+    }
+}
+
+
+/* 2. Mobile Menu (Offcanvas) Styling */
+
+.offcanvas {
+    background-color: var(--section-bg);
+    /* Adapts to Dark/Light mode */
+    height: 100vh;
+    /* Full screen height */
+}
+
+.offcanvas-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 80px;
+}
+
+.mobile-nav-link {
+    font-size: 2rem;
+    /* Big text for easy clicking */
+    font-weight: 800;
+    color: var(--text-main);
+    text-decoration: none;
+    text-transform: uppercase;
+    margin-bottom: 30px;
+    /* Space between links */
+    transition: transform 0.2s;
+}
+
+.mobile-nav-link:hover {
+    color: var(--primary-lime);
+    transform: scale(1.1);
+}
+
+
+/* Fix Close Button color in Dark Mode */
+
+.btn-close {
+    filter: invert(var(--invert-value));
+}
+
+
+/* Theme Toggle Button Style */
+
+.theme-btn {
+    color: var(--nav-text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    transition: background 0.3s;
+}
+
+.theme-btn:hover {
+    background: rgba(128, 128, 128, 0.2);
+}
+
+
+/* Mobile Menu Colors */
+
+.offcanvas {
+    background-color: var(--section-bg);
+}
+
+.mobile-nav-link {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-main);
+    text-decoration: none;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+
+/* Invert the close button in dark mode so we can see it */
+
+.btn-close {
+    filter: invert(var(--invert-value));
+}
+
+
+/* Hamburger Icon Color Fix */
+
+.fa-bars {
+    color: var(--nav-text);
+}
+
+
+/* =========================================
+    4. HERO SECTION
+    ========================================= */
+
+.hero-section {
+    position: relative;
+    height: 100vh;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-bg-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    animation: kenBurns 20s ease-in-out infinite alternate;
+}
+
+@keyframes kenBurns {
+    0% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(1.15);
+    }
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: 1;
+}
+
+.main-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+}
+
+
+/* Hero Typography */
+
+.hero-title {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: clamp(3rem, 7vw, 6rem);
+    color: white;
+    /* Always white on hero image */
+    text-transform: uppercase;
+    line-height: 0.95;
+    text-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+.btn-custom {
+    background-color: var(--primary-lime);
+    color: #000;
+    font-weight: 700;
+    padding: 14px 45px;
+    border-radius: 50px;
+    border: none;
+    font-size: 1rem;
+    box-shadow: 0 5px 15px rgba(205, 220, 57, 0.3);
+    transition: transform 0.3s;
+}
+
+.btn-custom:hover {
+    transform: translateY(-5px);
+    background-color: #e6ee9c;
+}
+
+
+/* Animations */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s ease-out;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+/* =========================================
+    5. NEW ERA SECTION
+    ========================================= */
+
+.new-era-section {
+    position: relative;
+    background-color: var(--section-bg);
+    padding: 80px 0;
+    transition: background-color 0.3s ease;
+}
+
+.section-header h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    color: var(--text-main);
+    text-transform: uppercase;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+
+.section-header p {
+    font-size: clamp(1rem, 1.2vw, 1.2rem);
+    color: var(--text-secondary);
+    max-width: 700px;
+    margin: 0 auto 40px auto;
+}
+
+
+/* Paint Stroke Slider */
+
+.paint-stroke-container {
+    position: relative;
+    margin: 60px 0;
+    padding: 40px 0;
+    overflow: hidden;
+}
+
+.paint-bg {
+    position: absolute;
+    top: 50%;
+    left: -10%;
+    width: 120%;
+    height: 140%;
+    transform: translateY(-50%) rotate(-2deg);
+    background-color: var(--primary-lime);
+    z-index: 1;
+    clip-path: polygon(0 5%, 5% 0, 15% 5%, 25% 0, 35% 5%, 45% 0, 55% 5%, 65% 0, 75% 5%, 85% 0, 95% 5%, 100% 0, 100% 95%, 95% 100%, 85% 95%, 75% 100%, 65% 95%, 55% 100%, 45% 95%, 35% 100%, 25% 95%, 15% 100%, 5% 95%, 0 100%);
+    opacity: 0.8;
+}
+
+.slider-track {
+    display: flex;
+    gap: 20px;
+    width: max-content;
+    position: relative;
+    z-index: 5;
+    animation: infiniteScroll 40s linear infinite;
+}
+
+.slider-track:hover {
+    animation-play-state: paused;
+}
+
+@keyframes infiniteScroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+
+/* Cards */
+
+.content-card {
+    flex: 0 0 320px;
+    height: 450px;
+    border-radius: 20px;
+    overflow: hidden;
+    position: relative;
+    background: var(--card-bg);
+    box-shadow: 0 10px 20px var(--shadow-color);
+    transition: transform 0.3s ease, background 0.3s, box-shadow 0.3s;
+}
+
+.content-card:hover {
+    transform: scale(1.02);
+}
+
+.content-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-dark {
+    background-color: #0e0e0e;
+    /* Keeps dark aesthetic even in light mode */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 30px;
+    color: white;
+}
+
+.card-dark h3 {
+    font-weight: 900;
+    font-size: 2.2rem;
+    text-transform: uppercase;
+    line-height: 1;
+    z-index: 2;
+}
+
+.card-dark span {
+    color: var(--primary-lime);
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .content-card {
+        flex: 0 0 260px;
+        height: 380px;
+    }
+}
+
+.production-section {
+    padding: 100px 0;
+    background-color: var(--bg-color);
+    /* Matches theme */
+    overflow: hidden;
+}
+
+
+/* Typography */
+
+.production-text p.lead {
+    color: var(--text-main);
+    font-size: 1.25rem;
+}
+
+.description-text {
+    font-size: 0.95rem;
+    line-height: 1.8;
+}
+
+
+/* The Image Blob Shape */
+
+.image-blob-wrapper {
+    width: 100%;
+    height: 400px;
+    position: relative;
+    overflow: hidden;
+    /* Creating a shape similar to the reference (Comma/Quote style) */
+    border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+    box-shadow: 10px 10px 30px var(--shadow-color);
+    transition: border-radius 0.5s ease;
+}
+
+.image-blob-wrapper:hover {
+    /* Morphs slightly on hover */
+    border-radius: 60% 40% 30% 70% / 50% 60% 40% 50%;
+}
+
+.blob-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+/* --- FLIP CARDS --- */
+
+.flip-card {
+    background-color: transparent;
+    width: 100%;
+    height: 250px;
+    /* Height of the white squares */
+    perspective: 1000px;
+    /* 3D effect depth */
+    cursor: pointer;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+    box-shadow: 0 10px 25px var(--shadow-color);
+    border-radius: 20px;
+}
+
+
+/* Flip on Hover */
+
+.flip-card:hover .flip-card-inner {
+    transform: rotateY(180deg);
+}
+
+
+/* Front and Back common styles */
+
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -webkit-backface-visibility: hidden;
+    backface-visibility: hidden;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+
+/* Front Style (Clean, White/Dark) */
+
+.flip-card-front {
+    background-color: var(--card-bg);
+    color: var(--primary-purple);
+    /* Text Color */
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.card-title-text {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    color: var(--primary-lime);
+    /* The Green/Lime color from the design */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+
+/* In Dark Mode, adjust text color if needed */
+
+body.dark-mode .card-title-text {
+    color: var(--primary-lime);
+}
+
+
+/* Back Style (The Reveal) */
+
+.flip-card-back {
+    background-color: var(--primary-purple);
+    color: white;
+    transform: rotateY(180deg);
+}
+
+.flip-card-back h5 {
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--primary-lime);
+}
+
+.stages-section {
+    padding: 80px 0;
+    background-color: var(--bg-color);
+    overflow: hidden;
+}
+
+
+/* Wrapper for the Right Image */
+
+.sticky-image-wrapper {
+    position: sticky;
+    top: 100px;
+    /* Stays visible while scrolling */
+    height: 600px;
+    width: 100%;
+    border-radius: 0 30px 30px 0;
+    overflow: hidden;
+    margin-left: -50px;
+    /* Creates the overlap effect behind cards */
+    box-shadow: 20px 20px 50px rgba(0, 0, 0, 0.2);
+    z-index: 0;
+}
+
+.sticky-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: opacity 0.4s ease-in-out, transform 0.6s ease;
+}
+
+.sticky-image-wrapper .img-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, var(--bg-color) 0%, transparent 40%);
+    pointer-events: none;
+}
+
+
+/* Stage Cards */
+
+.stage-card {
+    display: flex;
+    align-items: center;
+    background: var(--card-bg);
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 20px var(--shadow-color);
+    transition: transform 0.3s ease, box-shadow 0.3s;
+    cursor: pointer;
+    position: relative;
+    z-index: 2;
+    /* Sits above image */
+    border-left: 5px solid transparent;
+}
+
+
+/* Hover Effect for Cards */
+
+.stage-card:hover,
+.stage-card.active {
+    transform: translateX(10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    border-left: 5px solid var(--primary-lime);
+}
+
+
+/* The Number */
+
+.stage-number {
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: var(--primary-lime);
+    /* Brand color */
+    margin-right: 25px;
+    line-height: 1;
+    font-family: 'Anton', sans-serif;
+}
+
+.stage-content h5 {
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: var(--text-main);
+}
+
+.stage-date {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    font-weight: 600;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+
+/* SPECIAL STYLE FOR CARD 5 (The Big One) */
+
+.stage-card.final-stage {
+    background-color: var(--primary-purple);
+    /* Using Brand Purple */
+    display: block;
+    /* Stack content vertically */
+    padding: 40px;
+    margin-top: 30px;
+    border-left: none;
+}
+
+.final-stage .stage-number {
+    font-size: 5rem;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.final-stage:hover {
+    transform: scale(1.02);
+    border-left: none;
+}
+
+
+/* Mobile Adjustments */
+
+@media (max-width: 991px) {
+    .sticky-image-wrapper {
+        display: none;
+        /* Hide huge image on mobile */
+    }
+    .stage-card {
+        flex-direction: row;
+    }
+    .final-stage {
+        padding: 30px;
+    }
+}
+
+.stage-desc {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+    /* Grey text */
+    margin-top: 10px;
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+
+/* Dark Mode adjustment for description */
+
+body.dark-mode .stage-desc {
+    color: #b0b0b0;
+}
+
+
+/* --- UPDATES FOR CARD 5 (Final Stage) --- */
+
+
+/* Ensure the Final Stage container behaves like a block for bigger content */
+
+.stage-card.final-stage {
+    background-color: var(--primary-purple);
+    /* Purple Background */
+    display: block;
+    padding: 40px;
+    margin-top: 30px;
+    border-left: none;
+}
+
+
+/* Make sure all text inside the final card is white */
+
+.final-stage .stage-number {
+    font-size: 5rem;
+    margin-bottom: 15px;
+    color: #ffffff;
+    /* White number */
+}
+
+.final-stage h4,
+.final-stage .stage-date,
+.final-stage .stage-desc {
+    color: #ffffff !important;
+    /* Force white text */
+}
+
+.final-stage .stage-desc {
+    opacity: 0.9;
+    font-size: 1rem;
+    /* Slightly larger text for the finale */
+}
+
+
+/* Wrapper for the Right Image */
+
+.sticky-image-wrapper {
+    /* Changed from fixed height (600px) to 100% to match content height */
+    height: 100%;
+    min-height: 100%;
+    /* Ensures it fills the column */
+    width: 100%;
+    border-radius: 0 30px 30px 0;
+    overflow: hidden;
+    margin-left: -50px;
+    /* Creates the overlap effect */
+    box-shadow: 20px 20px 50px rgba(0, 0, 0, 0.2);
+    z-index: 0;
+}
+
+
+/* Ensure the image covers the full area */
+
+.sticky-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Key property to fill height without distortion */
+    transition: opacity 0.4s ease-in-out;
+}
+
+
+/* Optional: Make the final stage card purple and text white */
+
+.stage-card.final-stage {
+    background-color: var(--primary-purple);
+    padding: 40px;
+    margin-top: 30px;
+    border-left: none;
+}
+
+.stage-card.final-stage h4,
+.stage-card.final-stage .stage-date,
+.stage-card.final-stage .stage-desc {
+    color: white !important;
+}
+
+.stage-card.final-stage .stage-number {
+    color: white;
+    font-size: 5rem;
+}
+
+
+/* =========================================
+   8. AWARDS SECTION STYLES
+   ========================================= */
+
+.awards-section {
+    position: relative;
+    padding: 100px 0;
+    overflow: hidden;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+}
+
+
+/* Background Image Styles */
+
+.awards-bg-img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+
+/* Overlay to make white text readable */
+
+.awards-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Dark purple overlay */
+    background: linear-gradient(135deg, rgba(59, 45, 104, 0.9) 0%, rgba(59, 45, 104, 0.7) 100%);
+    z-index: 1;
+}
+
+
+/* The Glass Container */
+
+.glass-award-panel {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 30px;
+    padding: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Big Card (Top) */
+
+.award-card.big-card {
+    background-color: var(--primary-lime);
+    color: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    box-shadow: 0 10px 20px rgba(205, 220, 57, 0.3);
+}
+
+.award-card.big-card h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 800;
+    margin: 0;
+    text-transform: uppercase;
+    font-size: 2rem;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.award-card.big-card:hover {
+    transform: scale(1.02);
+}
+
+
+/* The Grid for Small Cards */
+
+.award-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* 3 Columns */
+    gap: 15px;
+}
+
+
+/* Small Cards */
+
+.award-card.small-card {
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    border-radius: 15px;
+    padding: 20px 10px;
+    text-align: center;
+    color: #fff;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100px;
+}
+
+.award-card.small-card:hover {
+    background-color: #fff;
+    color: var(--primary-purple);
+    border-color: #fff;
+    transform: translateY(-5px);
+}
+
+
+/* Mobile Grid Fix */
+
+@media (max-width: 768px) {
+    .award-grid {
+        grid-template-columns: repeat(2, 1fr);
+        /* 2 Columns on mobile */
+    }
+    .award-card.big-card h3 {
+        font-size: 1.5rem;
+    }
+}
+
+
+/* =========================================
+         9. INFO / FAQ SECTION
+         ========================================= */
+
+.info-section {
+    padding: 80px 0;
+    background-color: var(--bg-color);
+}
+
+
+/* Custom Tabs Styling */
+
+.custom-tabs {
+    border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+}
+
+body.dark-mode .custom-tabs {
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+}
+
+.custom-tabs .nav-link {
+    color: var(--text-secondary);
+    font-weight: 700;
+    border: none;
+    background: transparent;
+    font-size: 1.1rem;
+    padding: 15px 25px;
+    position: relative;
+    transition: color 0.3s;
+}
+
+.custom-tabs .nav-link:hover {
+    color: var(--primary-lime);
+}
+
+
+/* Active State - The Green Underline */
+
+.custom-tabs .nav-link.active {
+    color: var(--text-main);
+}
+
+.custom-tabs .nav-link.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    /* Placed exactly on the border line */
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background-color: var(--primary-lime);
+    border-radius: 2px 2px 0 0;
+}
+
+
+/* Custom Accordion Styling */
+
+.custom-accordion .accordion-item {
+    border: none;
+    background: transparent;
+    margin-bottom: 15px;
+}
+
+.custom-accordion .accordion-button {
+    background-color: #f0f4f8;
+    /* Light gray-blue from image */
+    color: #1a1a1a;
+    font-weight: 700;
+    border-radius: 8px !important;
+    box-shadow: none;
+    padding: 20px;
+    border: none;
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+    background-color: #e2e8f0;
+    /* Slightly darker when open */
+    color: var(--primary-purple);
+    box-shadow: none;
+}
+
+.custom-accordion .accordion-body {
+    padding: 20px;
+    color: var(--text-secondary);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+
+/* Dark Mode Adjustments for Accordion */
+
+body.dark-mode .custom-accordion .accordion-button {
+    background-color: #1e1e1e;
+    color: #fff;
+}
+
+body.dark-mode .custom-accordion .accordion-button:not(.collapsed) {
+    background-color: #2a2a2a;
+    color: var(--primary-lime);
+}
+
+
+/* =========================================
+         10. PERFORMANCE SECTION (THEME AWARE)
+         ========================================= */
+
+
+/* Default (Light Mode) Variables for this section */
+
+.performance-section {
+    --perf-bg: #ffffff;
+    --perf-text: #1a1a1a;
+    --perf-subtext: #666666;
+    --card-bg: rgba(0, 0, 0, 0.05);
+    --card-border: rgba(0, 0, 0, 0.1);
+    --icon-bg: rgba(59, 45, 104, 0.1);
+    /* Light Purple tint */
+    --icon-color: var(--primary-purple);
+    background-color: var(--perf-bg);
+    padding: 100px 0;
+    position: relative;
+    overflow: hidden;
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    transition: background-color 0.3s ease;
+}
+
+
+/* Dark Mode Overrides */
+
+body.dark-mode .performance-section {
+    --perf-bg: #050505;
+    --perf-text: #ffffff;
+    --perf-subtext: #aaaaaa;
+    --card-bg: rgba(255, 255, 255, 0.05);
+    --card-border: rgba(255, 255, 255, 0.1);
+    --icon-bg: rgba(205, 220, 57, 0.1);
+    /* Light Lime tint */
+    --icon-color: var(--primary-lime);
+}
+
+
+/* --- Element Styling using Variables --- */
+
+.performance-section .section-title {
+    color: var(--perf-text);
+}
+
+.performance-section .section-desc {
+    color: var(--perf-subtext);
+}
+
+.performance-section .text-highlight {
+    color: var(--perf-text);
+}
+
+
+/* Pricing Card */
+
+.pricing-card {
+    background: var(--card-bg);
+    border: 1px solid var(--card-border);
+    transition: all 0.3s ease;
+}
+
+.pricing-text {
+    color: var(--perf-text);
+}
+
+
+/* Feature List */
+
+.feature-list li {
+    font-size: 1.1rem;
+    color: var(--perf-text);
+    transition: transform 0.2s;
+}
+
+.feature-list li:hover {
+    transform: translateX(10px);
+}
+
+.feature-list i {
+    background: var(--icon-bg);
+    color: var(--icon-color) !important;
+    /* Overrides inline style if needed */
+    padding: 10px;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* Canvas Glow Effect */
+
+.canvas-glow {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1;
+    pointer-events: none;
+    /* Dynamic Glow Color */
+    background: radial-gradient(circle, rgba(59, 45, 104, 0.1) 0%, transparent 60%);
+}
+
+body.dark-mode .canvas-glow {
+    background: radial-gradient(circle, rgba(205, 220, 57, 0.1) 0%, transparent 60%);
+}
+
+
+/* Canvas Sizing */
+
+#globeCanvas {
+    width: 100%;
+    height: 500px;
+    z-index: 2;
+    cursor: grab;
+}
+
+.performance-section .btn-custom {
+    box-shadow: 0 0 20px rgba(205, 220, 57, 0.4);
+}
+
+
+/* =========================================
+   PRELOADER
+   ========================================= */
+
+#preloader {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--bg-color);
+    /* Matches theme */
+    z-index: 9999;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: opacity 0.5s ease;
+}
+
+.loader-spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid rgba(0, 0, 0, 0.1);
+    border-top: 5px solid var(--primary-lime);
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+body.dark-mode .loader-spinner {
+    border: 5px solid rgba(255, 255, 255, 0.1);
+    border-top: 5px solid var(--primary-lime);
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
